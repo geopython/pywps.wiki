@@ -7,8 +7,8 @@ Open
 ----
 
 1. The project has demonstrated that it has an open, active and healthy user and developer community:
-    - [] Open: projects are expected to function in an open and public manner and include:
-    - [] Open source license(s),
+    - [ ] Open: projects are expected to function in an open and public manner and include:
+    - [ ] Open source license(s),
     - [ ] Open communication channels,
     - [ ] Open decision making process.
 2. Active and healthy community:
@@ -29,16 +29,15 @@ We need to ensure that the project owns or otherwise has obtained the ability to
 
 Processes
 ---------
-The project has code under configuration management.
-Eg, subversion, git.
-The project uses an issue tracker and keeps the status of the issue tracker up to date.
-The project has documented its management processes. 
-This is typically done within a Developers Guide or Project Management Plan.
-The project has a suitable open governance policy ensuring decisions are made, documented and adhered to in a public manner. 
-This typically means a Project Management Committee has been established with a process for adding new members. A robust Project Management Committee will typically draw upon developers, users and key stakeholders from multiple organisations as there will be a greater variety of technical visions and the project is more resilient to a sponsor leaving.
-The project uses public communication channels for decision making to maintain transparency.
-E.g. archived email list(s), archived IRC channel(s), public issue tracker.
+- [ ] The project has code under configuration management. Eg, subversion, git.
+- [ ] The project uses an issue tracker and keeps the status of the issue tracker up to date.
+- [ ] The project has documented its management processes. 
+      This is typically done within a Developers Guide or Project Management Plan.
+      - [ ] The project has a suitable open governance policy ensuring decisions are made, documented and adhered to in a public manner. This typically means a Project Management Committee has been established with a process for adding new members. A robust Project Management Committee will typically draw upon developers, users and key stakeholders from multiple organisations as there will be a greater variety of technical visions and the project is more resilient to a sponsor leaving.
+      - [ ] The project uses public communication channels for decision making to maintain transparency.  E.g. archived email list(s), archived IRC channel(s), public issue tracker. 
+
 Documentation
+-------------
 
 The project has user documentation:
 Including sufficient detail to guide a new user through performing the core functionality provided by the application.
