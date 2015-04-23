@@ -40,24 +40,30 @@ Processes
 Documentation
 -------------
 
-The project has user documentation:
-Including sufficient detail to guide a new user through performing the core functionality provided by the application.
-The project has developer documentation:
-Including checkout and build instructions.
-Including commented code, ideally published for developer use.
-Examples: javadocs for Java applications, or Sphinx documentation for Python applications.
-Providing sufficient detail for an experienced programmer to contribute patches or a new module in accordance with the project's programming conventions.
+- [ ] The project has user documentation:
+     
+     - [ ] Including sufficient detail to guide a new user through performing the core functionality provided by the application.
+
+- [ ] The project has developer documentation:
+
+      - [ ] Including checkout and build instructions.
+      - [ ] Including commented code, ideally published for developer use. Examples: javadocs for Java applications, or Sphinx documentation for Python applications.
+
+      - [ ] Providing sufficient detail for an experienced programmer to contribute patches or a new module in accordance with the project's programming conventions.
+
 Release Procedure
+-----------------
 
 In order to maintain a consistent level of quality, the project should follow defined release and testing processes.
-The project follows a defined release process:
-Which includes execution of the testing process before releasing a stable release.
-The project follows a documented testing process. 
-Ideally, this includes both automated and manual testing
-Ideally this includes documented conformance to set quality goals, such as reporting Percentage Code Coverage of Unit Tests.
-Release and testing processes provide sufficient detail for an experienced programmer to follow.
-OSGeo Committees and Community
 
+- [ ] The project follows a defined release process: Which includes execution of the testing process before releasing a stable release.
+- [ ] The project follows a documented testing process. 
+      * Ideally, this includes both automated and manual testing
+      * Ideally this includes documented conformance to set quality goals, such as reporting Percentage Code Coverage of Unit Tests.
+- [ ] Release and testing processes provide sufficient detail for an experienced programmer to follow.
+
+OSGeo Committees and Community
+==============================
 The OSGeo Foundation is made up of a number of committees, projects and local chapters. This section gathers up information these groups have requested from OSGeo projects. These expectations are not mandatory requirements before graduation, but a project should be prepared to address them in order to be considered a good OSGeo citizen.
 Board
 
