@@ -4,4 +4,4 @@
 * [Technical Infrastructure](TechnicalInfrastructure)
 
 # Developer Documentation
-* [Source Code Header Template](SourceCodeHeaderTemplate)
+* [Templates](Templates)
