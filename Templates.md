@@ -4,19 +4,20 @@ This page documents commonly used idioms and text within the project.  They are 
 
 # Project Name
 
-PyWPS, not pywps, pyWPS
+- :+1: PyWPS
+- :-1: pywps, pyWPS, PYWPS
 
 # Project Description
 
-PyWPS is an implementation of the Web Processing Service standard from the Open Geospatial Consortium. PyWPS is written in Python.
+`PyWPS is an implementation of the Web Processing Service standard from the Open Geospatial Consortium. PyWPS is written in Python.`
 
 # Project Keywords
 
-PyWPS, WPS, OGC, processing
+`PyWPS, WPS, OGC, processing`
 
 # Source Code Header
 
-Use the below header for all source code/files.  Note to replace `YYYY` with
+Use the below header for all source code/files.  Note to always replace `YYYY` with
 the current year.
 
 ```
