@@ -11,7 +11,7 @@ Continuous Integration | https://travis-ci.org/#!/geopython/pywps| @tomkralidis
 Issue Tracker / Wiki | * https://github.com/geopython/pywps/issues * https://github.com/geopython/pywps/wiki | @geopython/pywps
 Mailing List | http://lists.osgeo.org/mailman/listinfo/pywps-dev via OSGeo | @jachym
 Google+ Community | https://plus.google.com/communities/103965491493827721776 | @ldesousa
-Nabble forum | TODO vis OSGeo forum | @jsanz
+Nabble forum | http://osgeo-org.1560.x6.nabble.com/PyWPS-f5250613.html via OSGeo forum | @jsanz
 IRC | irc://irc.freenode.net/#geopython | @jachym, @tomkralidis
 Launchpad.net Packaging / PPA | TODO | @kalxas
 OSGeo-live | TODO | @geopython/pywps
