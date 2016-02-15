@@ -16,4 +16,4 @@ IRC | irc://irc.freenode.net/#geopython | @jachym, @tomkralidis
 Launchpad.net Packaging / PPA | TODO | @kalxas
 OSGeo-live | TODO | @geopython/pywps
 PyPI | https://pypi.python.org/pypi/pywps | @jachym
-Ohloh.net | http://www.ohloh.net/p/PyWPS| @jachym, @tomkralidis
+Open Hub | http://www.ohloh.net/p/PyWPS| @jachym, @tomkralidis
