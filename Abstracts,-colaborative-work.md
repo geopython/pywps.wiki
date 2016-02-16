@@ -1,1 +1,1 @@
-1. [GeoPython conference 2016]
+1. [[GeoPython conference 2016]]
