@@ -23,7 +23,8 @@ the current year.
 ```
 ###############################################################################
 #
-# Copyright (C) 2014-YYYY PyWPS Development Team, represented by Jachym Cepicky
+# Copyright (C) 2014-YYYY PyWPS Development Team, represented by 
+# PyWPS Project Steering Committee
 #
 # Permission is hereby granted, free of charge, to any person obtaining a copy
 # of this software and associated documentation files (the "Software"), to
@@ -48,8 +49,8 @@ the current year.
 
 # Source Code Copyright One-Liner
 
-`Copyright (C) 2014-2016 PyWPS Development Team, represented by Jachym Cepicky.`
+`Copyright (C) 2014-2016 PyWPS Development Team, represented by PyWPS PSC`
 
 # Docs Copyright One-Liner
 
-`Copyright (C) 2014-2016 PyWPS Development Team, represented by Jachym Cepicky.  This work is licensed under a Creative Commons Attribution 4.0 International License`
+`Copyright (C) 2014-2016 PyWPS Development Team, represented by PyWPS PSC.  This work is licensed under a Creative Commons Attribution 4.0 International License`
