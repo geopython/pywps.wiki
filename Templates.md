@@ -52,6 +52,4 @@ the current year.
 
 # Docs Copyright One-Liner
 
-# Source Code Copyright One Liner
-
 `Copyright (C) 2014-2016 PyWPS Development Team, represented by Jachym Cepicky.  This work is licensed under a Creative Commons Attribution 4.0 International License`
