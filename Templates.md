@@ -1,6 +1,6 @@
 # Overview
 
-This page documents commonly used idioms and text within the project.  They are documented here for consistency so the PyWPS community can reuse with consistency.
+This page documents commonly used idioms and text within the project.  They are documented here so the PyWPS community can reuse with consistency.
 
 # Project Name
 
