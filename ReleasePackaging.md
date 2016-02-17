@@ -6,22 +6,18 @@
 
 # Debian Packaging
 
-You need the following packages to be able to build a **.deb** package:
+```bash
 
-* devscripts
-* debhelper
-* python-setuptools
-
-For a new debian release follow these steps:
-
-* Update ``/debian/changelog``
-
-	    $ cd debian
-	    $ dch 
-
-* Build binary package (from ``pywps`` root directory)
-
-	    $ debuild -b -uc -us
+# you need the following packages to be able to build a .deb package
+sudo apt-get install devscripts debhelper python-setuptools
+# for a new debian release follow these steps:
+# Update `/debian/changelog`
+cd debian
+dch
+cd ..
+# build binary package (from ``pywps`` root directory)
+debuild -b -uc -us
+```
 
 ## Note On Licensing
 
