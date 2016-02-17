@@ -39,15 +39,19 @@ Several services are in place - proprietary(-cloud) (Dropbox, Google Drive, Box,
 
 **Required skills:** Python intermediate coder, awareness of [OGC OWS services](http://opengeospatial.org)
 
-### Publishing data with help of UMN MapServer
+### Publishing data to MapServer and pycsw 
 
-OGC WPS 1.0.0 Standard and it's best-practice document do enable to publish OGC OWS services as result. Naturally that would be OGC WCS and WFS (and WMS). PyWPS will never provide such functionality by itself, but it will use external services. In current stable version of PyWPS (3.x), basic steps for UMN MapServer support are done. 
+OGC WPS 1.0.0 Standard and its best-practice document enable to publish OGC OWS services as result. Naturally that would be OGC WCS and WFS (and WMS). PyWPS will never provide such functionality by itself, but it will use external services. In current stable version of PyWPS (3.x), basic steps for MapServer support are done. 
 
-We would like to implement support for usage of UMN MapServer, to be used for output data serving, via OGC services. This should be done using standard MapServer Mapfile configuration.
+We would like to implement support for usage of MapServer, to be used for output data serving, via OGC services. This should be done using standard MapServer Mapfile configuration.
+
+As part of MapServer OWS publishing, if a metadata document is available, PyWPS can publish directly to CSW given CSW's Transaction operation.  Deeper integration with pycsw is also possible given pycsw is also a Python implementation.
+
+Having a rich publishing workflow to data and metadata services from PyWPS makes this workflow really attractive to so many downstream possibilities (GeoNode, QGIS) either directly in Python or via WPS proper.
 
 **Mentor name:** Luís de Sousa, luis.a.de.sousa gmail com
 
-**Required skills:** Python intermediate coder with user experience in [UMN MapServer](http://mapserver.org), awareness of [OGC OWS services](http://opengeospatial.org)
+**Required skills:** Python intermediate coder with user experience in [MapServer](http://mapserver.org), awareness of [pycsw](http://pycsw.org) and [OGC Web services](http://opengeospatial.org),
 
 
 ### Publishing data with help of GeoServer
@@ -56,7 +60,7 @@ OGC WPS 1.0.0 Standard and it's best-practice document do enable to publish OGC 
 
 We would like to implement support for usage of [GeoServer](http://geoserver.org), to be used for output data serving, via OGC services. This should be done using [REST interface of GeoServer](http://docs.geoserver.org/stable/en/user/rest/)
 
-**Mentor name:** Jachym Cepicky, jachym.cepicky google com
+**Mentor name:** Jachym Cepicky, jachym.cepicky gmail com
 
 **Required skills:** Python intermediate coder with experience in REST APIs, GeoServer user is advantage, awareness of [OGC OWS services](http://opengeospatial.org)
 
