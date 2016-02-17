@@ -15,7 +15,7 @@ sudo apt-get install devscripts debhelper python-setuptools
 cd debian
 dch
 cd ..
-# build binary package (from ``pywps`` root directory)
+# build binary package
 debuild -b -uc -us
 ```
 
