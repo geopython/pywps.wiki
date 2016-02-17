@@ -14,14 +14,14 @@ You need the following packages to be able to build a **.deb** package:
 
 For a new debian release follow these steps:
 
-1. Update ``/debian/changelog``
+* Update ``/debian/changelog``
 
-	$ cd debian
-	$ dch 
+	    $ cd debian
+	    $ dch 
 
-2. Build binary package (from ``pywps`` root directory)
+* Build binary package (from ``pywps`` root directory)
 
-	$ debuild -b -uc -us
+	    $ debuild -b -uc -us
 
 ## Note On Licensing
 
