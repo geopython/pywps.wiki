@@ -5,4 +5,5 @@
 * [Technical Infrastructure](TechnicalInfrastructure)
 
 # Developer Documentation
+* [Release Packaging](ReleasePackaging)
 * [Templates](Templates)
