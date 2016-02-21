@@ -8,6 +8,7 @@ Demo Server | http://demo.pywps.org/ (runs https://github.com/geopython/demo.pyw
 Downloads | https://github.com/geopython/pywps/releases | @geopython/pywps
 Source Code Management | https://github.com/geopython/pywps| @geopython/pywps
 Continuous Integration | https://travis-ci.org/#!/geopython/pywps| @tomkralidis
+Coverage Testing | https://coveralls.io/github/geopython/PyWPS | @tomkralidis
 Issue Tracker / Wiki | * https://github.com/geopython/pywps/issues * https://github.com/geopython/pywps/wiki | @geopython/pywps
 Mailing List | http://lists.osgeo.org/mailman/listinfo/pywps-dev via OSGeo | @jachym
 Google+ Community | https://plus.google.com/communities/103965491493827721776 | @ldesousa
