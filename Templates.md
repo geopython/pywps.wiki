@@ -49,8 +49,8 @@ the current year.
 
 # Source Code Copyright One-Liner
 
-`Copyright (C) 2014-2016 PyWPS Development Team, represented by PyWPS PSC`
+`Copyright (C) 2014-YYYY PyWPS Development Team, represented by PyWPS PSC`
 
 # Docs Copyright One-Liner
 
-`Copyright (C) 2014-2016 PyWPS Development Team, represented by PyWPS PSC.  This work is licensed under a Creative Commons Attribution 4.0 International License`
+`Copyright (C) 2014-YYYY PyWPS Development Team, represented by PyWPS PSC.  This work is licensed under a Creative Commons Attribution 4.0 International License`
