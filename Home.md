@@ -4,6 +4,9 @@
 * [OSGeo Incubation checklist](OSGeo_Incubation_checklist)
 * [Technical Infrastructure](TechnicalInfrastructure)
 
-# Developer Documentation
+# Community
+* [Online Meetings](OnlineMeetings)
+
+# Developer Resources
 * [Release Packaging](ReleasePackaging)
 * [Templates](Templates)
