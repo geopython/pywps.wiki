@@ -5,7 +5,7 @@
 * [Technical Infrastructure](TechnicalInfrastructure)
 
 # Community
-* [Online Meetings](OnlineMeetings)
+* [Meetings](Meetings)
 
 # Developer Resources
 * [Release Packaging](ReleasePackaging)
