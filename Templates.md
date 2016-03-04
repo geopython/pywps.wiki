@@ -23,7 +23,7 @@ the current year.
 ```
 ###############################################################################
 #
-# Copyright (C) 2014-YYYY PyWPS Development Team, represented by 
+# Copyright (C) 2014-YYYY PyWPS Development Team, represented by
 # PyWPS Project Steering Committee
 #
 # Permission is hereby granted, free of charge, to any person obtaining a copy
