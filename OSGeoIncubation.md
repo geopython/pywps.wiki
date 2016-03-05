@@ -1,6 +1,6 @@
 * [Incubation Application](http://trac.osgeo.org/osgeo/ticket/337)
 * [Motion to enter Incubation](http://osgeo-org.1560.x6.nabble.com/motion-PyWPS-to-enter-incubation-td5200075.html) -- [passed](http://osgeo-org.1560.x6.nabble.com/motion-PyWPS-to-enter-incubation-tp5200075p5202649.html)
-* Project Graduation Checklist
+* [Project Graduation Checklist](ProjectGraduationChecklist)
 * Project Provenance Review (TBD)
 * Tickets related to Incubation
  * [Open](https://github.com/geopython/pywps/issues?q=is%3Aissue+label%3A%22OSGeo+Incubation%22+is%3Aopen)
