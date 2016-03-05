@@ -2,6 +2,7 @@
 
 * [Live Deployments](LiveDeployments)
 * [OSGeo Incubation](OSGeoIncubation)
+* [OSGeo-Live](OSGeoLive)
 * [Technical Infrastructure](TechnicalInfrastructure)
 
 # Community
