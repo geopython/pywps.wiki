@@ -1,0 +1,1 @@
+* [Application to add to OSGeo-Live](OSGeoLiveApplication)
