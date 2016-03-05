@@ -1,5 +1,3 @@
-# OSGeo-Live Application
-
 Based on the [Live GIS Disc Apply questionnaire](https://wiki.osgeo.org/wiki/Live_GIS_Disc_Apply).
 
 **Creation Date**: 05 March 2016
