@@ -2,6 +2,8 @@
 
 Based on the [OSGeo Project Graduation Checklist version 2.0](http://www.osgeo.org/incubator/process/project_graduation_checklist.html).
 
+**Creation Date**: 05 March 2016
+
 # Incubation Checklist
 
 ## Open
