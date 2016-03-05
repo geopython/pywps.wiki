@@ -1,7 +1,7 @@
 # Welcome to the PyWPS wiki!
 
 * [Live Deployments](LiveDeployments)
-* [OSGeo Incubation checklist](OSGeo_Incubation_checklist)
+* [OSGeo Incubation](OSGeoIncubation)
 * [Technical Infrastructure](TechnicalInfrastructure)
 
 # Community
