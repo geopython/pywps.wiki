@@ -101,6 +101,6 @@ The System Administration Committee is available to help with infrastructure and
 
 - A project may optionally request SAC help to make use 
  - [ ] OSGeo issue tracker: **Not requested: PyWPS issues are managed on [GitHub](https://github.com/geopython/pywps/issues)**
- - [x] OSGeo mailing list: exists already
+ - [x] OSGeo mailing list: [exists already](https://lists.osgeo.org/cgi-bin/mailman/listinfo/pywps-dev)
  - [ ] OSGeo svn: **Not requested: PyWPS source code is managed on [GitHub](https://github.com/geopython/pywps)**
  - [ ] http://downloads.osgeo.org
