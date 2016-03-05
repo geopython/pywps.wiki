@@ -17,8 +17,8 @@ Application:
  - Open HUB provides metrics to help assess the health of a project. Eg: http://adhoc.osgeo.osuosl.org/livedvd/docs/en/metrics.html Could you please ensure that your project is registered with Open HUB, and Open HUB has been updated to reference the correct code repository(s) for your project. What is the Open HUB URL for your project? **https://www.openhub.net/p/PyWPS**
  - What is the size of the user community? You can often answer this by mentioning downloads, or describing a healthy, busy email list? **TODO**
  - What is the size of your developer community **(5-6 core developers)**
- - Do you have a bug free, stable release? **yes, PyWPS has regression testing.  Bugs/issues are managed via GitHub and triaged accordingly**
- - Please discuss the level of testing that your project has gone through. **TODO**
+ - Do you have a bug free, stable release? **yes**
+ - Please discuss the level of testing that your project has gone through. **PyWPS has regression testing.  Bugs/issues are managed via GitHub and triaged accordingly**
  - How long has the project has had mature code.  **Started in 2006, PyWPS has had stable releases since 2008 with PyWPS 3.0.0**
 - OSGeo-Live is targeted at applications that people can use rather than libraries. Does the application have a user interface (possibly a command line interface) that a user can interact with? (We do make an exception for Incubated OSGeo Libraries, and will include Project Overviews for these libraries, even if they don't have a user interface.).  **PyWPS is configurable via the command line and configuration files.  PyWPS does not have a graphical user interface**
 - We give preference to OSGeo Incubated Projects, or Projects which are presented at FOSS4G conferences. If your project is involved in OSGeo Incubation, or has been selected to be presented at FOSS4G, then please mention it. **PyWPS is currently working through the OSGeo incubation process**
