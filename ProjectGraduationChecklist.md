@@ -97,7 +97,7 @@ As an example the PostGIS release procedure asks that the release be checked wit
 The System Administration Committee is available to help with infrastructure and facilities. Information for this committee is collected as part of the Project Graduation Checklist.
 
 - The following should be set up:
- - [ ] A http://projectname.osgeo.org domain name: **Not requested: the osgeo.org website should link to pywps.org**
+ - [ ] A http://projectname.osgeo.org domain name: **Not requested: the osgeo.org website should link to <http://pywps.org>**
 
 - A project may optionally request SAC help to make use 
  - [ ] OSGeo issue tracker: **Not requested: PyWPS issues are managed on [GitHub](https://github.com/geopython/pywps/issues)**
