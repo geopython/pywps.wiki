@@ -57,47 +57,50 @@ We need to ensure that the project owns or otherwise has obtained the ability to
 ## Release Procedure
 In order to maintain a consistent level of quality, the project should follow defined release and testing processes.
 
-    The project follows a defined release process:
-        Which includes execution of the testing process before releasing a stable release.
-    The project follows a documented testing process.
-    Ideally, this includes both automated and manual testing
-    Ideally this includes documented conformance to set quality goals, such as reporting Percentage Code Coverage of Unit Tests.
-    Release and testing processes provide sufficient detail for an experienced programmer to follow.
+- [ ] The project follows a defined release process:
+ - [ ] Which includes execution of the testing process before releasing a stable release.
+- [ ] The project follows a documented testing process. Ideally, this includes both automated and manual testing. Ideally this includes documented conformance to set quality goals, such as reporting Percentage Code Coverage of Unit Tests.
+- [ ] Release and testing processes provide sufficient detail for an experienced programmer to follow.
 
 # OSGeo Committees and Community
 The OSGeo Foundation is made up of a number of committees, projects and local chapters. This section gathers up information these groups have requested from OSGeo projects. These expectations are not mandatory requirements before graduation, but a project should be prepared to address them in order to be considered a good OSGeo citizen.
+
 ## Board
 The OSGeo Board holds ultimate responsibility for all OSGeo activities. The Board requests:
 
-    A project provide a Project Officer as primary contact point:
-        The Project Officer should be listed at Officers and Board of Directors and Contacts
-        This person is established when the incubation committee recommends the project for graduation
-        Your community can change the project officer as needed
-        Add an agenda item to the next board meeting so they can recognise the change of officer.
+- [ ] A project provide a Project Officer as primary contact 
+
+ - The Project Officer should be listed at Officers and Board of Directors and Contacts
+ - This person is established when the incubation committee recommends the project for graduation
+ - Your community can change the project officer as needed
+ - Add an agenda item to the next board meeting so they can recognise the change of officer.
 
 ## Marketing
 Access to OSGeo's Marketing_Committee and associated Marketing Pipeline is one of the key benefits of joining the OSGeo foundation. The Marketing Committee requests:
 
-    Marketing artefacts have been created about the project in line with the incubation criteria listed in the OSGeo Marketing Committee's Marketing Artefacts.
-    This lists the documentation requirements for OSGeo-Live. Marketing Artefacts include:
-        Application Overview
-        Application Quick Start
-        Logo
-        Graphical Image
-    Ideally, stable version(s) of executable applications are bundled with appropriate distributions.
-    In most cases, this will at least include OSGeo-Live, but may also include DebianGIS, UbuntuGIS, and/or osgeo4w, ms4w, etc.)
+- [ ] Marketing artefacts have been created about the project in line with the incubation criteria listed in the OSGeo Marketing Committee's Marketing Artefacts. This lists the documentation requirements for OSGeo-Live. Marketing Artefacts include:
+ - Application 
+ - Application Quick Start
+ - Logo
+ - Graphical Image
+
+- [ ] Ideally, stable version(s) of executable applications are bundled with appropriate distributions.  In most cases, this will at least include OSGeo-Live, but may also include DebianGIS, UbuntuGIS, and/or osgeo4w, ms4w, etc.)
 
 ## Projects
-Projects do not exist in isolation; and are expected to communicate and collaborate on key issues.
+
+- [ ] Projects do not exist in isolation; and are expected to communicate and collaborate on key issues.
 
 As an example the PostGIS release procedure asks that the release be checked with MapServer, GeoServer and others.
+
 ## SAC
+
 The System Administration Committee is available to help with infrastructure and facilities. Information for this committee is collected as part of the Project Graduation Checklist.
 
-    The following should be set up:
-        A http://projectname.osgeo.org domain name
-    A project may optionally request SAC help to make use of:
-        OSGeo issue tracker
-        OSGeo mailing list
-        OSGeo svn
-        http://downloads.osgeo.org
+- The following should be set up:
+ - [ ] A http://projectname.osgeo.org domain name
+
+- A project may optionally request SAC help to make use 
+ - [ ] OSGeo issue tracker
+ - [ ] OSGeo mailing list
+ - [ ] OSGeo svn
+ - [ ] http://downloads.osgeo.org
