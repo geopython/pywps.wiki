@@ -1,4 +1,4 @@
-# The new PyWPS-4: your Python based WPS server
+# The new PyWPS-4: your Python based WPS server (PyWPS project report)
 ## Authors: 
 Jachym, Luís, Jonas, (who else?)
 ## Keywords: 
@@ -14,3 +14,5 @@ PyWPS offers a straightforward WPS development framework with the increasingly p
 Future goals of the project include automatic publication of geo-spatial results through a WFS/WCS server such as MapServer and Geoserver and support for Transactional WPS with a process scheduler. 
 
 Within this talk the authors present the current state of the new PyWPS-4, insights how easy it is to create processes and show demonstrations how these services are currently being provided on the Internet.
+
+We would also like to present PyWPS project news, report about on going OSGeo incubation and present new Project Steering Committee.
