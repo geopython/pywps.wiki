@@ -11,8 +11,6 @@ Initially started in 2006, PyWPS has been completely re-written for PyWPS-4 taki
 
 PyWPS offers a straightforward WPS development framework with the increasingly popular Python language. Python offers easy access to a vast array of code libraries that can be easily used in the processes, in particular those for geo-spatial data manipulation, e.g. GRASS, GDAL/OGR, Fiona, Shapely, etc., but also to statistics packages (e.g. rpy2 for R statistics) and data analysis tools (e.g. pandas). PyWPS offers storage mechanisms for process inputs and outputs and spawns processes to the background for asynchronous execution requests.
 
-Future goals of the project include automatic publication of geo-spatial results through a WFS/WCS server such as MapServer and Geoserver and support for Transactional WPS with a process scheduler. 
+Future goals of the project include automatic publication of geo-spatial results through a WFS/WCS server such as MapServer and Geoserver and support for Transactional WPS with a process scheduler.
 
-Within this talk the authors present the current state of the new PyWPS-4, insights how easy it is to create processes and show demonstrations how these services are currently being provided on the Internet.
-
-We would also like to present PyWPS project news, report about on going OSGeo incubation and present new Project Steering Committee.
+The authors present general project news like to on going OSGeo incubation and the new Project Steering Committee as well as the current state of PyWPS, and show demonstrations how these services are currently being provided.
