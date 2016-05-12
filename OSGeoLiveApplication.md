@@ -1,6 +1,7 @@
 Based on the [Live GIS Disc Apply questionnaire](https://wiki.osgeo.org/wiki/Live_GIS_Disc_Apply).
 
 **Creation Date**: 05 March 2016
+**Revision Date**: 12 May 2016
 
 Application:
 
@@ -13,7 +14,7 @@ Application:
  - What language is it written in? **Python**
  - Which version of the application should be included in the next OSGeo-Live release? **3.2.5**
 - Stability is very important to us on OSGeo-Live. If a new user finds a bug in one application, it will tarnish the reputation of all other OSGeo-Live applications as well. (We pay most attention to the following answers):
- - If risk adverse organisations have deployed your application into production, it would imply that these organisations have verified the stability of your software. Has the application been rolled out to production into risk (ideally risk adverse) organisations? Please mention some of these organisations? **The Meteorological Service of Canada, the WMO WOUDC project, TODO: add more examples**
+ - If risk adverse organisations have deployed your application into production, it would imply that these organisations have verified the stability of your software. Has the application been rolled out to production into risk (ideally risk adverse) organisations? Please mention some of these organisations? The Meteorological Service of Canada, the WMO WOUDC project, Department of Earth Observation at the Friedrich-Schiller University Jena (Germany)
  - Open HUB provides metrics to help assess the health of a project. Eg: http://adhoc.osgeo.osuosl.org/livedvd/docs/en/metrics.html Could you please ensure that your project is registered with Open HUB, and Open HUB has been updated to reference the correct code repository(s) for your project. What is the Open HUB URL for your project? **https://www.openhub.net/p/PyWPS**
  - What is the size of the user community? You can often answer this by mentioning downloads, or describing a healthy, busy email list? **TODO**
  - What is the size of your developer community **(5-6 core developers)**
