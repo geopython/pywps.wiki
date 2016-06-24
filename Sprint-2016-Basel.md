@@ -16,6 +16,9 @@ Basel, Switzerland
 * Merge branches with previous versions and create tags #134
 * Travis work again #133
 * fix safe file handling in unit tests #109
+* Move pywps-demo to pywps-app
+* Make the pywps-demo work with apache and flask at once
+* Service should consume more then one configuration files #139
 
 * PyWPS from "technology" to "product" - getting financial resources for future development
 * TODOs on the way to PyWPS 4.0
