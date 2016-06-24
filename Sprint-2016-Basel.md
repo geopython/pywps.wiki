@@ -43,6 +43,7 @@ Basel, Switzerland
 * ~5 cakes
 * 1 icecream
 * 20+ cups of tee (~10 herbal, ~5 black, ~5 green)
+* ~4 club mate
 
 # Photos
 
