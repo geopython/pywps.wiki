@@ -8,6 +8,7 @@ Basel, Switzerland
 
 * @Jachym
 * @ldesousa
+* @tomkralidis (remotely)
 
 # Things discussed
 
