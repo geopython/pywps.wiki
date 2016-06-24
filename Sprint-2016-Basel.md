@@ -27,6 +27,10 @@ Basel, Switzerland
 * implement maxoperations config value #65
 * Working on #138 - GRASS GIS, not done yet, dancing around GRASS to pass propper environment variables
 
+* Moved `pywps/pywps-4-demo`  to `geopython/pywps-demo`
+* Cleaned `pywps` organisation from old repositories
+* Official [presentation](https://github.com/pywps/presentation)
+
 # Refreshment consumed
 
 * 20+ coffees
@@ -34,3 +38,10 @@ Basel, Switzerland
 * 10+ croissants 
 * ~5 cakes
 * 1 icecream
+
+# Photos
+
+![Code sprint day](https://pbs.twimg.com/media/Cld12EVWkAAgIaM.jpg:large)
+![Discussion](https://pbs.twimg.com/media/ClkiQT9WAAAGOY-.jpg:large)
+![Luis presenting](https://pbs.twimg.com/media/ClnplLYWEAA3Osf.jpg)
+![Luis presenting](https://pbs.twimg.com/media/ClnthwCWkAALLip.jpg:large)
