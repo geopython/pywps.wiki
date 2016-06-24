@@ -26,3 +26,11 @@ Basel, Switzerland
 * Issue an explicit message when the _handler method returns an invalid response #135
 * implement maxoperations config value #65
 * Working on #138 - GRASS GIS, not done yet, dancing around GRASS to pass propper environment variables
+
+# Refreshment consumed
+
+* 20+ coffees
+* ~3 beers
+* 10+ croissants 
+* ~5 cakes
+* 1 icecream
