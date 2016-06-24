@@ -38,6 +38,7 @@ Basel, Switzerland
 * 10+ croissants 
 * ~5 cakes
 * 1 icecream
+* 20+ cups of tee (~10 herbal, ~5 black, ~5 green)
 
 # Photos
 
