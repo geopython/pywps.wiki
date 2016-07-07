@@ -2,3 +2,6 @@
 * [PSC Meeting (2016-06-09)](Meeting-2016-06-09)
 * [PSC Meeting (2016-05-05)](Meeting-2016-05-05)
 * [PSC Meeting (2016-03-10)](Meeting-2016-03-10)
+
+# Code sprints
+* [2016 GeoPython, Basel](Sprint-2016-Basel)
