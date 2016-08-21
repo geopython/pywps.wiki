@@ -117,6 +117,34 @@ This workshop is
 </wps:Execute>
 ```
 
+#### Execute - async
+
+```xml
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<wps:Execute service="WPS" version="1.0.0" xmlns:ows="http://www.opengis.net/ows/1.1" xmlns:wps="http://www.opengis.net/wps/1.0.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.opengis.net/wps/1.0.0 http://schemas.opengis.net/wps/1.0.0/wpsExecute_request.xsd">
+  <ows:Identifier>demobuffer</ows:Identifier>
+  <wps:DataInputs>
+    <wps:Input>
+      <ows:Identifier>vector</ows:Identifier>
+      <wps:Reference method="GET" xlink:href="http://localhost:5000/static/data/point.gml"/>
+    </wps:Input>
+    <wps:Input>
+      <ows:Identifier>size</ows:Identifier>
+      <wps:Data>
+        <wps:LiteralData>30</wps:LiteralData>
+      </wps:Data>
+    </wps:Input>
+  </wps:DataInputs>
+<wps:ResponseForm>
+    <wps:ResponseDocument status="true" storeExecuteResponse="true">
+      <wps:Output asReference="true">
+        <ows:Identifier>buffer</ows:Identifier>
+      </wps:Output>
+    </wps:ResponseDocument>
+  </wps:ResponseForm>
+</wps:Execute>
+```
+
 ## Closing
 
 Final words
