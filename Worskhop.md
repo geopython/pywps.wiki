@@ -42,20 +42,22 @@ This workshop is
 `wget --post-file file.xml --content-on-error -O - "http://localhost:5000/wps"`
 
 #### GetCapabilities
-`<?xml version="1.0" encoding="UTF-8"?>
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
 <wps:GetCapabilities language="cz" service="WPS" xmlns:ows="http://www.opengis.net/ows/1.1" xmlns:wps="http://www.opengis.net/wps/1.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.opengis.net/wps/1.0.0 http://schemas.opengis.net/wps/1.0.0/wpsGetCapabilities_request.xsd">
   <wps:AcceptVersions>
     <ows:Version>1.0.0</ows:Version>
   </wps:AcceptVersions>
-</wps:GetCapabilities>`
+</wps:GetCapabilities>
+```
 
 #### DescribeProcess
-`
+```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <wps:DescribeProcess service="WPS" version="1.0.0" xmlns:ows="http://www.opengis.net/ows/1.1" xmlns:wps="http://www.opengis.net/wps/1.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.opengis.net/wps/1.0.0 http://schemas.opengis.net/wps/1.0.0/wpsDescribeProcess_request.xsd">
   <ows:Identifier>demobuffer</ows:Identifier>
 </wps:DescribeProcess>
-`
+```
 
 ## Closing
 
