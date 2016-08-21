@@ -33,10 +33,23 @@ This workshop is
 
 ## Testing
 
-* GetCapabilities | http://localhost:5000/wps?service=wps&request=getcapabilities
-* DescribeProcess | http://localhost:5000/wps?service=wps&request=DescribeProcess&version=1.0.0&identifier=buffer
-* ... ADD MORE
+* [GetCapabilities](http://localhost:5000/wps?service=wps&request=getcapabilities)
+* [DescribeProcess](http://localhost:5000/wps?service=wps&request=DescribeProcess&version=1.0.0&identifier=demobuffer)
+* [Execute -- GET](http://localhost:5000/wps?service=wps&request=Execute&version=1.0.0&identifier=demobuffer&datainputs=vector=@href=http%3A//localhost%3A5000/static/data/point.gml;size=20)
 
-## Closing
+### POST requests
+
+wget --post-file file.xml --content-on-error -O - "http://localhost:5000/wps"
+
+#### GetCapabilities
+`<?xml version="1.0" encoding="UTF-8"?>
+<wps:GetCapabilities language="cz" service="WPS" xmlns:ows="http://www.opengis.net/ows/1.1" xmlns:wps="http://www.opengis.net/wps/1.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.opengis.net/wps/1.0.0 http://schemas.opengis.net/wps/1.0.0/wpsGetCapabilities_request.xsd">
+  <wps:AcceptVersions>
+    <ows:Version>1.0.0</ows:Version>
+  </wps:AcceptVersions>
+</wps:GetCapabilities>`
+
+
+## Cl
 
 Final words
