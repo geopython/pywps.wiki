@@ -138,7 +138,7 @@ This workshop is
 <wps:ResponseForm>
     <wps:ResponseDocument status="true" storeExecuteResponse="true">
       <wps:Output asReference="true">
-        <ows:Identifier>buffer</ows:Identifier>
+        <ows:Identifier>output</ows:Identifier>
       </wps:Output>
     </wps:ResponseDocument>
   </wps:ResponseForm>
