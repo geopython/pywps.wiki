@@ -26,11 +26,15 @@ In person, FOSS4G 2016, Bonn, Germany, Basecamp, 19:00, up-stairs
 
 ## Discussions
 
-* #118 
+* #118
+* Winter code sprint would be nice, Germany? LinuxHotel? Finding budget would be nice, tent is possible. Max 100 Euros/Person/Day. Jorge proposes Netherlands. +tickets 
+* 
 
 ## Action Items
 
-* 
+* Jonas and Jorge check for winter codesprint venue
+* Jonas ask by FOSSGIS for funding
+* https://wiki.osgeo.org/wiki/GeoServer_Code_Sprint_2016
 
 ## Next Meeting
 
