@@ -8,6 +8,7 @@
 * Workshop at FOSS4G-Bonn
 * Winter code sprint
 * Process discovery https://github.com/geopython/pywps-demo/issues/16
+* PyWPS-Demo tagging 
 * Next steps
 
 ## Attending
