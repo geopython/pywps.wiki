@@ -1,5 +1,6 @@
 ## Agenda
 
+* hoodies and t-shirts
 * Release progress of PyWPS-4.0.0
 * OSGeo incubation
 * OSGeo-Live
