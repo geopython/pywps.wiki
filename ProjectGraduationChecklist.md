@@ -49,8 +49,8 @@ We need to ensure that the project owns or otherwise has obtained the ability to
 
 ## Documentation
 
-- [ ] The project has user documentation:
- - [ ] Including sufficient detail to guide a new user through performing the core functionality provided by the application.
+- [x] The project has user documentation:
+ - [x] Including sufficient detail to guide a new user through performing the core functionality provided by the application.
 - [ ] The project has developer documentation:
  - [ ] Including checkout and build instructions.
  - [ ] Including commented code, ideally published for developer use. Examples: javadocs for Java applications, or Sphinx documentation for Python 
