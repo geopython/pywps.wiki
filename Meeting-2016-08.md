@@ -6,6 +6,7 @@
 * OSGeo-Live
 * GSoC students reports
 * Workshop at FOSS4G-Bonn
+* Winter code sprint
 * Next steps
 
 ## Attending
