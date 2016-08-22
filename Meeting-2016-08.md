@@ -7,21 +7,25 @@
 * GSoC students reports
 * Workshop at FOSS4G-Bonn
 * Winter code sprint
+* Process discovery https://github.com/geopython/pywps-demo/issues/16
 * Next steps
 
 ## Attending
 
-\#geopython at irc.freenode.net at [2016-08-02 15:00:00 UTC](http://www.timeanddate.com/worldclock/meetingdetails.html?year=2016&month=8&day=02&hour=15&min=0&sec=0&p1=250&p2=268&p3=3583&p4=2010&p5=204)
+In person, FOSS4G 2016, Bonn, Germany, Basecamp, 19:00, up-stairs
 
 * 
 
 
 ## Motions
 
-* 
+* To mark current "master" as RC1
+
 **Result**: 
 
 ## Discussions
+
+* #118 
 
 ## Action Items
 
