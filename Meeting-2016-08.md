@@ -15,8 +15,10 @@
 
 In person, FOSS4G 2016, Bonn, Germany, Basecamp, 19:00, up-stairs
 
-* 
-
+* Jachym Cepicky
+* Jonas Eberle
+* Jorge de Jesus
+* Luís de Sousa
 
 ## Motions
 
@@ -35,6 +37,7 @@ In person, FOSS4G 2016, Bonn, Germany, Basecamp, 19:00, up-stairs
 * Jonas and Jorge check for winter codesprint venue
 * Jonas ask by FOSSGIS for funding
 * https://wiki.osgeo.org/wiki/GeoServer_Code_Sprint_2016
+
 
 ## Next Meeting
 
