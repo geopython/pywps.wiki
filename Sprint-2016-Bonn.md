@@ -19,6 +19,8 @@ Bonn, Germany, FOSS4G
 * Dockerising of processes
 * Documentation
 * Synchronised tagging between PyWPS and the Demo application
+* Triggering final OSGeo accreditation ahead of FOSS4G2017
+* PyWPS hoodies and stickers
 
 # Things done
 
