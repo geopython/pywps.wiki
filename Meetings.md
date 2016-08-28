@@ -6,3 +6,4 @@
 
 # Code sprints
 * [2016 GeoPython, Basel](Sprint-2016-Basel)
+* [FOSS4G2016, Bonn](Sprint-2016-Bonn)
