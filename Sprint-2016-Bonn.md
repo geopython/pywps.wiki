@@ -18,13 +18,25 @@ Bonn, Germany, FOSS4G
 * Rewrite logging so it uses sqlalchemy #151, #172
 * Dockerising of processes
 * Documentation
-
+* Synchronised tagging between PyWPS and the Demo application
 
 # Things done
 
 * Rewritten logging so it uses sqlalchemy #172, #151
-* 
+* Fixed bug with Status document (not updated)
 
+# Ideas to follow up
+
+* Winter Code Sprint
+ * Hosted at GeoCAT head quarters (contact: Tranks)
+ * Seek funding for travelling
+* Docker
+ * think of it as a means for different execution backends (52 North doing it)
+* Celery
+ * how can it help with child process management?
+* Scientific article on PyWPS 4.0
+ * packaged as a methodology
+ * target: Environmental Modelling and Software (EMS)
 
 # Refreshment consumed
 
