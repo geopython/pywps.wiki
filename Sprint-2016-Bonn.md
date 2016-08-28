@@ -26,6 +26,15 @@ Bonn, Germany, FOSS4G
 
 * Rewritten logging so it uses sqlalchemy #172, #151
 * Fixed bug with Status document (not updated)
+* Issues closed: 
+ * #109
+ * #137
+ * #140
+ * #159
+ * #151
+ * #167
+ * #169
+ * #171
 
 # Ideas to follow up
 
