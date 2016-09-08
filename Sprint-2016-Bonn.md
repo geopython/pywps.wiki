@@ -38,7 +38,7 @@ Bonn, Germany, FOSS4G
 
 # Ideas to follow up
 
-* Winter Code Sprint
+* [Winter Code Sprint](2017WinterCodeSprint)
  * Hosted at GeoCAT head quarters (contact: Tranks)
  * Seek funding for travelling
 * Docker
