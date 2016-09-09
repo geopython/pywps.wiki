@@ -15,4 +15,5 @@ During the [Code Sprint at the FOSS4G conference](Sprint-2016-Bonn) the PSC disc
 * WPS 2.0
 * Process containerisation
 * Docker images as back end environments
+* Integration with other Python libraries and bridges
 * Scientific article
