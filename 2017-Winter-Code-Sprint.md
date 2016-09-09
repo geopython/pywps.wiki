@@ -1,4 +1,4 @@
-During the [Code Sprint at the FOSS4G conference](Sprint-2016-Bonn) the PSC discussed the organisation of a code sprint during the coming winter, about 6 months later. Still during the conference contacts were made with potential sponsors; GeoCAT their to host the event at their headquarters in Bennekom (Netherlands) providing both for work space and lodging.
+During the [Code Sprint at the FOSS4G conference](Sprint-2016-Bonn) the PSC discussed the organisation of a code sprint during the coming winter, about 6 months later. Still during the conference contacts were made with potential sponsors; GeoCAT showed available to host the event at their headquarters in Bennekom (Netherlands) providing both for work space and lodging.
 
 ## Budget
 
