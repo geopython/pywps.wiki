@@ -1,0 +1,54 @@
+**TABLE OF CONTENTS**
+* [1. Manual Review](#manrev)
+ * [1a.   Source](#source)
+ * [1b.   Documentation](#docs)
+ * [1c.   Data](#data)
+* [2. Automated Review](#autorev)
+* [3. Copyright Holders](#copyhold)
+
+# About this Document
+
+This is the PyWPS code providence review, covering issues raised for each module
+in PyWPS, during the OSGeo Incubation process. The goal here is to check the file headers (fill them in if
+needed) and confirm that the information is correct.  The associated ticket is [#130](../issues/130).
+
+|**Key**           | Definition |
+|--------------------|------------|
+| :grey_question:    | not checked yet |
+| :question:         |check in progress |
+| :question: :heavy_exclamation_mark: | check is stuck, header or license requires developer attention |
+| :white_check_mark: :heavy_check_mark: | checked, all clear |
+| :white_check_mark: :heavy_exclamation_mark: | checked, warning (missing information) |
+| :white_check_mark: :bangbang: | checked, fix me! requires developer attention |
+
+A typical PyWPS header can be found in TBD
+
+# <a name="manrev"></a>1. Manual Review
+
+## <a name="source"></a>1a. Source Code
+
+TODO
+
+
+# <a name="autorev"></a>2. Automated Review
+
+The manual review should be backed up with an automated QA check.
+
+**Searches Used**
+```bash
+# find all code files
+find . -type f -name "*.py"
+# find all code files that do not have copyright assigned
+find . -name "*.py" | xargs egrep -L -i -H '(.+)Copyright \(c\) 2015 (.+)'
+# find all code files with code snippets which are lifted from elsewhere
+find . -type f -name "*.py" | xargs egrep "\#.*http"
+```
+
+# <a name="copyhold"></a>3. Copyright Holders
+
+This is a list compiled through the Provenance Review, of all copyright holders listed in the source files.
+This list is of essentially everyone who would need to agree to relicense the project.
+
+|**Copyright Holder**           | Component|
+|--------------------|------------|
+| foo| bar |
