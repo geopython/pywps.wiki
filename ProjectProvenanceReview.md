@@ -11,7 +11,7 @@
 
 # <a name="about"></a>1. About this Document
 
-This is the PyWPS code providence review, covering issues raised for each module
+This is the PyWPS code provenance review, covering issues raised for each module
 in PyWPS, during the OSGeo Incubation process. The goal here is to check the file headers (fill them in if
 needed) and confirm that the information is correct.  The associated ticket is [#130](../issues/130).
 
