@@ -27,7 +27,7 @@ A typical PyWPS header can be found in TBD
 
 ## Overview
 
-This review is based on the PyWPS stable branch (pywps-3.2).  While PyWPS 4 is near final, we choose review the stable code.
+This review is based on the PyWPS stable branch ([pywps-3.2](https://github.com/geopython/pywps/tree/pywps-3.2)).  While PyWPS 4 is near final, we choose review the stable code.
 
 ## <a name="source"></a>1a. Source Code
 
