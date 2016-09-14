@@ -98,6 +98,8 @@ A typical PyWPS header can be found in TBD
 
 ## <a name="data"></a>3c. Data
 
+No data is included as part of the source code.
+
 # <a name="autorev"></a>4. Automated Review
 
 The manual review should be backed up with an automated QA check.
