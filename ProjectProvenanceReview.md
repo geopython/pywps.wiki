@@ -1,16 +1,40 @@
 **TABLE OF CONTENTS**
-* [1. Manual Review](#manrev)
- * [1a.   Source](#source)
- * [1b.   Documentation](#docs)
- * [1c.   Data](#data)
-* [2. Automated Review](#autorev)
-* [3. Copyright Holders](#copyhold)
+* [1. About this Document](#about)
+* [2. Libraries](#libraries)
+* [3. Manual Review](#manrev)
+ * [3a.   Source](#source)
+ * [3b.   Documentation](#docs)
+ * [3c.   Data](#data)
+* [4. Automated Review](#autorev)
+* [5. Copyright Holders](#copyhold)
 
-# About this Document
+# <a name="about"></a>1. About this Document
 
 This is the PyWPS code providence review, covering issues raised for each module
 in PyWPS, during the OSGeo Incubation process. The goal here is to check the file headers (fill them in if
 needed) and confirm that the information is correct.  The associated ticket is [#130](../issues/130).
+
+# <a name="libraries"></a>2. Libraries
+
+|Library|Licence|Compatible?|Included in core?|Issue(s)?|Ok?|Comments |
+|---|---|---|---|---|---|---|
+|GDAL 1.10.1|MIT|yes|no||||
+|lxml 3.5.0|BSD|yes|no||||
+
+|**Key**           | Definition |
+|--------------------|------------|
+| :grey_question:    | not checked yet |
+| :question:         |check in progress |
+| :question: :heavy_exclamation_mark: | check is stuck, header or license requires developer attention |
+| :white_check_mark: :heavy_check_mark: | checked, all clear |
+| :white_check_mark: :heavy_exclamation_mark: | checked, warning (missing information) |
+| :white_check_mark: :bangbang: | checked, fix me! requires developer attention |
+
+# <a name="manrev"></a>3. Manual Review
+
+## Overview
+
+This review is based on the PyWPS stable branch ([pywps-3.2](https://github.com/geopython/pywps/tree/pywps-3.2)).  While PyWPS 4 is near final, we choose review the stable code.
 
 |**Key**           | Definition |
 |--------------------|------------|
@@ -23,13 +47,7 @@ needed) and confirm that the information is correct.  The associated ticket is [
 
 A typical PyWPS header can be found in TBD
 
-# <a name="manrev"></a>1. Manual Review
-
-## Overview
-
-This review is based on the PyWPS stable branch ([pywps-3.2](https://github.com/geopython/pywps/tree/pywps-3.2)).  While PyWPS 4 is near final, we choose review the stable code.
-
-## <a name="source"></a>1a. Source Code
+## <a name="source"></a>3a. Source Code
 
 **/**
 
@@ -75,8 +93,11 @@ This review is based on the PyWPS stable branch ([pywps-3.2](https://github.com/
 
 **/webservices/wsgi/**
 
+## <a name="docs"></a>3b. Documentation
 
-# <a name="autorev"></a>2. Automated Review
+## <a name="data"></a>3c. Data
+
+# <a name="autorev"></a>4. Automated Review
 
 The manual review should be backed up with an automated QA check.
 
@@ -90,7 +111,7 @@ find . -name "*.py" | xargs egrep -L -i -H '(.+)Copyright \(c\) 2015 (.+)'
 find . -type f -name "*.py" | xargs egrep "\#.*http"
 ```
 
-# <a name="copyhold"></a>3. Copyright Holders
+# <a name="copyhold"></a>5. Copyright Holders
 
 This is a list compiled through the Provenance Review, of all copyright holders listed in the source files.
 This list is of essentially everyone who would need to agree to relicense the project.
