@@ -7,6 +7,7 @@
  * [3c.   Data](#data)
 * [4. Automated Review](#autorev)
 * [5. Copyright Holders](#copyhold)
+* [6. Further Issues](#further-issues)
 
 # <a name="about"></a>1. About this Document
 
@@ -111,7 +112,7 @@ find . -name "*.py" | xargs egrep -L -i -H '(.+)Copyright \(c\) 2015 (.+)'
 find . -type f -name "*.py" | xargs egrep "\#.*http"
 ```
 
-# <a name="copyhold"></a>5. Copyright Holders
+# <a name="copyhold"></a>5. Copyright Holders / Committers
 
 This is a list compiled through the Provenance Review, of all copyright holders listed in the source files.
 This list is of essentially everyone who would need to agree to relicense the project.
@@ -119,3 +120,6 @@ This list is of essentially everyone who would need to agree to relicense the pr
 |**Copyright Holder**           | Component|
 |--------------------|------------|
 | foo| bar |
+
+# <a name="further-issues"></a>6. Further Issues
+*List or reference a list of any outstanding issues not already listed above. Typically link to issues in project's issue tracker.*
