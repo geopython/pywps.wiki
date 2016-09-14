@@ -25,9 +25,55 @@ A typical PyWPS header can be found in TBD
 
 # <a name="manrev"></a>1. Manual Review
 
+## Overview
+
+This review is based on the PyWPS stable branch (pywps-3.2).  While PyWPS 4 is near final, we choose review the stable code.
+
 ## <a name="source"></a>1a. Source Code
 
-TODO
+**/**
+
+**/doc/source/**
+
+**/pywps/**
+
+**/pywps/**
+
+**/pywps/Parser/**
+
+**/pywps/Process/**
+
+**/pywps/processes/**
+
+**/pywps/Templates/**
+
+**/pywps/Templates/1_0_0/**
+
+**/pywps/Templates/1_0_0/inc/**
+
+**/pywps/Wps/**
+
+**/pywps/Wps/Execute/**
+
+**/pywps/XSLT/**
+
+**/tests/**
+
+**/tests/processes/**
+
+**/tests/Templates/**
+
+**/tests/Templates/1_0_0/**
+
+**/tests/Templates/1_0_0/inc/**
+
+**/webservices/cgi/**
+
+**/webservices/mod_python/**
+
+**/webservices/tomcat/**
+
+**/webservices/wsgi/**
 
 
 # <a name="autorev"></a>2. Automated Review
