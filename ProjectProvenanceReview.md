@@ -80,7 +80,7 @@ A typical PyWPS header can be found in TBD
 |[pywps/Templates/1_0_0/inc/__init__.py](https://github.com/geopython/pywps/blob/pywps-3.2/pywps/Templates/1_0_0/inc/__init__.py)|unknown|no|needs source code header with copyright|no|||
 |[pywps/Templates/1_0_0/__init__.py](https://github.com/geopython/pywps/blob/pywps-3.2/pywps/Templates/1_0_0/__init__.py)|unknown|no|needs source code header with copyright|no|||
 |[pywps/Templates/__init__.py](https://github.com/geopython/pywps/blob/pywps-3.2/pywps/Templates/__init__.py)|unknown|no|needs source code header with copyright|no|||
-|[pywps/Wps/GetCapabilities.py](https://github.com/geopython/pywps/blob/pywps-3.2/pywps/Wps/GetCapabilities.py)|@jachym|yes|no|yes|||
+|[pywps/Wps/GetCapabilities.py](https://github.com/geopython/pywps/blob/pywps-3.2/pywps/Wps/GetCapabilities.py)|Jachym Cepicky|yes|no|yes|||
 |[pywps/Wps/Wsdl.py](https://github.com/geopython/pywps/blob/pywps-3.2/pywps/Wps/Wsdl.py)|Jachym Cepicky|yes|no|yes|||
 |[pywps/Wps/__init__.py](https://github.com/geopython/pywps/blob/pywps-3.2/pywps/Wps/__init__.py)|Jachym Cepicky|yes|no|yes|||
 |[pywps/Wps/Execute/UMN.py](https://github.com/geopython/pywps/blob/pywps-3.2/pywps/Wps/Execute/UMN.py)|Jachym Cepicky|yes|no|yes|||
