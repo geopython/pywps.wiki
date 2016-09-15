@@ -22,15 +22,6 @@ needed) and confirm that the information is correct.  The associated ticket is [
 |GDAL 1.10.1|MIT|yes|no||||
 |lxml 3.5.0|BSD|yes|no||||
 
-|**Key**           | Definition |
-|--------------------|------------|
-| :grey_question:    | not checked yet |
-| :question:         |check in progress |
-| :question: :heavy_exclamation_mark: | check is stuck, header or license requires developer attention |
-| :white_check_mark: :heavy_check_mark: | checked, all clear |
-| :white_check_mark: :heavy_exclamation_mark: | checked, warning (missing information) |
-| :white_check_mark: :bangbang: | checked, fix me! requires developer attention |
-
 # <a name="manrev"></a>3. Manual Review
 
 ## Overview
