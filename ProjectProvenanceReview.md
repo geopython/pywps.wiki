@@ -28,15 +28,6 @@ needed) and confirm that the information is correct.  The associated ticket is [
 
 This review is based on the PyWPS stable branch ([pywps-3.2](https://github.com/geopython/pywps/tree/pywps-3.2)).  While PyWPS 4 is near final, we choose review the stable code.
 
-|**Key**           | Definition |
-|--------------------|------------|
-| :grey_question:    | not checked yet |
-| :question:         |check in progress |
-| :question: :heavy_exclamation_mark: | check is stuck, header or license requires developer attention |
-| :white_check_mark: :heavy_check_mark: | checked, all clear |
-| :white_check_mark: :heavy_exclamation_mark: | checked, warning (missing information) |
-| :white_check_mark: :bangbang: | checked, fix me! requires developer attention |
-
 A typical PyWPS header can be found in TBD
 
 ## <a name="source"></a>3a. Source Code
