@@ -139,7 +139,7 @@ find . -type f -name "*.py" | xargs egrep "\#.*http"
 This is a list compiled through the Provenance Review, of all copyright holders listed in the source files.
 This list is of essentially everyone who would need to agree to relicense the project.
 
-A list of contributors can be found in https://github.com/geopython/pywps/issues/124.
+A list of contributors can be found in [#124](../issues/124).
 
 # <a name="further-issues"></a>6. Further Issues
 *List or reference a list of any outstanding issues not already listed above. Typically link to issues in project's issue tracker.*
