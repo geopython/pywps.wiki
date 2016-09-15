@@ -50,49 +50,69 @@ A typical PyWPS header can be found in TBD
 
 ## <a name="source"></a>3a. Source Code
 
-**/**
-
-**/doc/source/**
-
-**/pywps/**
-
-**/pywps/**
-
-**/pywps/Parser/**
-
-**/pywps/Process/**
-
-**/pywps/processes/**
-
-**/pywps/Templates/**
-
-**/pywps/Templates/1_0_0/**
-
-**/pywps/Templates/1_0_0/inc/**
-
-**/pywps/Wps/**
-
-**/pywps/Wps/Execute/**
-
-**/pywps/XSLT/**
-
-**/tests/**
-
-**/tests/processes/**
-
-**/tests/Templates/**
-
-**/tests/Templates/1_0_0/**
-
-**/tests/Templates/1_0_0/inc/**
-
-**/webservices/cgi/**
-
-**/webservices/mod_python/**
-
-**/webservices/tomcat/**
-
-**/webservices/wsgi/**
+|File|Licence|Copyright Holder|Licenced?|Issue(s)?|Ok?|Comments|
+|---|---|---|---|---|---|---|
+|[tests/Templates/1_0_0/inc/__init__.py](https://github.com/geopython/pywps/blob/pywps-3.2/tests/Templates/1_0_0/inc/__init__.py)|unknown|no|needs source code header with copyright|no|||
+|[tests/Templates/1_0_0/__init__.py](https://github.com/geopython/pywps/blob/pywps-3.2/tests/Templates/1_0_0/__init__.py)|unknown|no|needs source code header with copyright|no|||
+|[tests/Templates/__init__.py](https://github.com/geopython/pywps/blob/pywps-3.2/tests/Templates/__init__.py)|unknown|no|needs source code header with copyright|no|||
+|[tests/exceptions.py](https://github.com/geopython/pywps/blob/pywps-3.2/tests/exceptions.py)|unknown|no|needs source code header with copyright|no|||
+|[tests/envvars_tests.py](https://github.com/geopython/pywps/blob/pywps-3.2/tests/envvars_tests.py)|unknown|no|needs source code header with copyright|no|||
+|[tests/parser.py](https://github.com/geopython/pywps/blob/pywps-3.2/tests/parser.py)|unknown|no|needs source code header with copyright|no|||
+|[tests/exception.py](https://github.com/geopython/pywps/blob/pywps-3.2/tests/exception.py)|unknown|no|needs source code header with copyright|no|||
+|[tests/perform_requests.py](https://github.com/geopython/pywps/blob/pywps-3.2/tests/perform_requests.py)|unknown|no|needs source code header with copyright|no|||
+|[tests/process_inits.py](https://github.com/geopython/pywps/blob/pywps-3.2/tests/process_inits.py)|unknown|no|needs source code header with copyright|no|||
+|[tests/processes/returner.py](https://github.com/geopython/pywps/blob/pywps-3.2/tests/processes/returner.py)|unknown|no|needs source code header with copyright|no|||
+|[tests/processes/tests.py](https://github.com/geopython/pywps/blob/pywps-3.2/tests/processes/tests.py)|unknown|no|needs source code header with copyright|no|||
+|[tests/processes/buffer.py](https://github.com/geopython/pywps/blob/pywps-3.2/tests/processes/buffer.py)|unknown|no|needs source code header with copyright|no|||
+|[tests/processes/moreInOne.py](https://github.com/geopython/pywps/blob/pywps-3.2/tests/processes/moreInOne.py)|unknown|no|needs source code header with copyright|no|||
+|[tests/processes/dummyprocess.py](https://github.com/geopython/pywps/blob/pywps-3.2/tests/processes/dummyprocess.py)|unknown|no|needs source code header with copyright|no|||
+|[tests/processes/ultimatequestionprocess.py](https://github.com/geopython/pywps/blob/pywps-3.2/tests/processes/ultimatequestionprocess.py)|unknown|no|needs source code header with copyright|no|||
+|[tests/processes/__init__.py](https://github.com/geopython/pywps/blob/pywps-3.2/tests/processes/__init__.py)|unknown|no|needs source code header with copyright|no|||
+|[tests/processes/moreInstancesInOne.py](https://github.com/geopython/pywps/blob/pywps-3.2/tests/processes/moreInstancesInOne.py)|unknown|no|needs source code header with copyright|no|||
+|[tests/soap_tests.py](https://github.com/geopython/pywps/blob/pywps-3.2/tests/soap_tests.py)|unknown|no|needs source code header with copyright|no|||
+|[tests/schema_validation.py](https://github.com/geopython/pywps/blob/pywps-3.2/tests/schema_validation.py)|unknown|no|needs source code header with copyright|no|||
+|[tests/benchmark.py](https://github.com/geopython/pywps/blob/pywps-3.2/tests/benchmark.py)|Jorge de Jesus|yes|needs proper source code header with copyright|?|||
+|[setup.py](https://github.com/geopython/pywps/blob/pywps-3.2/setup.py)|unknown|no|needs source code header with copyright|no|||
+|[pywps/Exceptions.py](https://github.com/geopython/pywps/blob/pywps-3.2/pywps/Exceptions.py)|Jachym Cepicky|yes|no|yes|||
+|[pywps/Grass.py](https://github.com/geopython/pywps/blob/pywps-3.2/pywps/Grass.py)|Jachym Cepicky|yes|no|yes|||
+|[pywps/Template.py](https://github.com/geopython/pywps/blob/pywps-3.2/pywps/Template.py)|Jachym Cepicky|yes|no|yes|||
+|[pywps/Ftp.py](https://github.com/geopython/pywps/blob/pywps-3.2/pywps/Ftp.py)|Soeren Gebbert and Jachym Cepicky|yes|no|yes|||
+|[pywps/Templates/1_0_0/inc/__init__.py](https://github.com/geopython/pywps/blob/pywps-3.2/pywps/Templates/1_0_0/inc/__init__.py)|unknown|no|needs source code header with copyright|no|||
+|[pywps/Templates/1_0_0/__init__.py](https://github.com/geopython/pywps/blob/pywps-3.2/pywps/Templates/1_0_0/__init__.py)|unknown|no|needs source code header with copyright|no|||
+|[pywps/Templates/__init__.py](https://github.com/geopython/pywps/blob/pywps-3.2/pywps/Templates/__init__.py)|unknown|no|needs source code header with copyright|no|||
+|[pywps/Wps/GetCapabilities.py](https://github.com/geopython/pywps/blob/pywps-3.2/pywps/Wps/GetCapabilities.py)|Jachym Cepicky|yes|no|yes|||
+|[pywps/Wps/Wsdl.py](https://github.com/geopython/pywps/blob/pywps-3.2/pywps/Wps/Wsdl.py)|Jachym Cepicky|yes|no|yes|||
+|[pywps/Wps/__init__.py](https://github.com/geopython/pywps/blob/pywps-3.2/pywps/Wps/__init__.py)|Jachym Cepicky|yes|no|yes|||
+|[pywps/Wps/Execute/UMN.py](https://github.com/geopython/pywps/blob/pywps-3.2/pywps/Wps/Execute/UMN.py)|Jachym Cepicky|yes|no|yes|||
+|[pywps/Wps/Execute/__init__.py](https://github.com/geopython/pywps/blob/pywps-3.2/pywps/Wps/Execute/__init__.py)|Jachym Cepicky|yes|no|yes|||
+|[pywps/Wps/DescribeProcess.py](https://github.com/geopython/pywps/blob/pywps-3.2/pywps/Wps/DescribeProcess.py)|Jachym Cepicky|yes|no|yes|||
+|[pywps/Parser/GetCapabilities.py](https://github.com/geopython/pywps/blob/pywps-3.2/pywps/Parser/GetCapabilities.py)|Jachym Cepicky|yes|no|yes|||
+|[pywps/Parser/Execute.py](https://github.com/geopython/pywps/blob/pywps-3.2/pywps/Parser/Execute.py)|Jachym Cepicky|yes|no|yes|||
+|[pywps/Parser/Get.py](https://github.com/geopython/pywps/blob/pywps-3.2/pywps/Parser/Get.py)|Jachym Cepicky|yes|no|yes|||
+|[pywps/Parser/__init__.py](https://github.com/geopython/pywps/blob/pywps-3.2/pywps/Parser/__init__.py)|Jachym Cepicky|yes|no|yes|||
+|[pywps/Parser/Post.py](https://github.com/geopython/pywps/blob/pywps-3.2/pywps/Parser/Post.py)|Jachym Cepicky|yes|no|yes|||
+|[pywps/Parser/DescribeProcess.py](https://github.com/geopython/pywps/blob/pywps-3.2/pywps/Parser/DescribeProcess.py)|Jachym Cepicky|yes|no|yes|||
+|[pywps/processes/tests.py](https://github.com/geopython/pywps/blob/pywps-3.2/pywps/processes/tests.py)|unknown|no|needs source code header with copyright|no|||
+|[pywps/processes/moreInOne.py](https://github.com/geopython/pywps/blob/pywps-3.2/pywps/processes/moreInOne.py)|unknown|no|needs source code header with copyright|no|||
+|[pywps/processes/dummyprocess.py](https://github.com/geopython/pywps/blob/pywps-3.2/pywps/processes/dummyprocess.py)|unknown|no|needs source code header with copyright|no|||
+|[pywps/processes/ultimatequestionprocess.py](https://github.com/geopython/pywps/blob/pywps-3.2/pywps/processes/ultimatequestionprocess.py)|unknown|no|needs source code header with copyright|no|||
+|[pywps/processes/__init__.py](https://github.com/geopython/pywps/blob/pywps-3.2/pywps/processes/__init__.py)|unknown|no|needs source code header with copyright|no|||
+|[pywps/processes/moreInstancesInOne.py](https://github.com/geopython/pywps/blob/pywps-3.2/pywps/processes/moreInstancesInOne.py)|unknown|no|needs source code header with copyright|no|||
+|[pywps/XSLT/__init__.py](https://github.com/geopython/pywps/blob/pywps-3.2/pywps/XSLT/__init__.py)|unknown|no|needs source code header with copyright|no|||
+|[pywps/config.py](https://github.com/geopython/pywps/blob/pywps-3.2/pywps/config.py)|unknown|no|needs source code header with copyright|no|||
+|[pywps/__init__.py](https://github.com/geopython/pywps/blob/pywps-3.2/pywps/__init__.py)|Jachym Cepicky|yes|no|yes|||
+|[pywps/response.py](https://github.com/geopython/pywps/blob/pywps-3.2/pywps/response.py)|unknown|no|needs source code header with copyright|no|||
+|[pywps/Process/Process.py](https://github.com/geopython/pywps/blob/pywps-3.2/pywps/Process/Process.py)|unknown|no|needs source code header with copyright|no|||
+|[pywps/Process/InAndOutputs.py](https://github.com/geopython/pywps/blob/pywps-3.2/pywps/Process/InAndOutputs.py)|Jachym Cepicky|yes|no|yes|||
+|[pywps/Process/Lang.py](https://github.com/geopython/pywps/blob/pywps-3.2/pywps/Process/Lang.py)|Jachym Cepicky|yes|no|yes|||
+|[pywps/Process/__init__.py](https://github.com/geopython/pywps/blob/pywps-3.2/pywps/Process/__init__.py)|Jachym Cepicky|yes|no|yes|||
+|[pywps/Soap.py](https://github.com/geopython/pywps/blob/pywps-3.2/pywps/Soap.py)|Jachym Cepicky|yes|no|yes|||
+|[doc/source/conf.py](https://github.com/geopython/pywps/blob/pywps-3.2/doc/source/conf.py)|unknown|no|needs source code header with copyright|no|||
+|[wps.py](https://github.com/geopython/pywps/blob/pywps-3.2/wps.py)|Jachym Cepicky|yes|no|yes|||
+|[webservices/tomcat/PywpsServlet.py](https://github.com/geopython/pywps/blob/pywps-3.2/webservices/tomcat/PywpsServlet.py)|unknown|no|needs source code header with copyright|no|||
+|[webservices/wsgi/wsgiwps.py](https://github.com/geopython/pywps/blob/pywps-3.2/webservices/wsgi/wsgiwps.py)|Jachym Cepicky|yes|no|yes|||
+|[webservices/mod_python/wps.py](https://github.com/geopython/pywps/blob/pywps-3.2/webservices/mod_python/wps.py)|Jachym Cepicky|yes|no|yes|||
+|[webservices/cgi/pywps.cgi](https://github.com/geopython/pywps/blob/pywps-3.2/webservices/cgi/pywps.cgi)|Jachym Cepicky|yes|needs source code header with copyright|no|yes||
 
 ## <a name="docs"></a>3b. Documentation
 
