@@ -4,6 +4,8 @@
 
 ## Attending
 
+\#geopython channel at IRC at [2016-11-01 15:00 UTC](http://www.timeanddate.com/worldclock/meetingdetails.html?year=2016&month=11&day=01&hour=15&min=0&sec=0&p1=250&p2=268&p3=3583&p4=2010&p5=204)
+
 *
 
 ## Motions
