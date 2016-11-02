@@ -1,7 +1,7 @@
 ## Agenda
 * adding tests to standard PyWPS distribution #197
 * issue #183 https://github.com/geopython/pywps/issues/183 and #185 https://github.com/geopython/pywps/issues/185
-* incubation
+* osgeo incubation review https://github.com/geopython/pywps/issues?q=is%3Aissue+is%3Aopen+label%3A%22OSGeo+Incubation%22
 
 ## Attending
 
