@@ -1,7 +1,7 @@
 ## Agenda
 * adding tests to standard PyWPS distribution #197
 * #183
-*
+* incubation
 
 ## Attending
 
