@@ -21,6 +21,9 @@
 ## Discussions
 
 * #197 - everybody seems ok, wait till @cehbrecht confirms, it's ok
+* incubation: plan 1hour IRC meeting and we are done
+* #185 and #183 are serious blockers
+* EU-founded projects removed from pywps.org and contributors - we need them back
 
 ## Action Items
 
