@@ -1,6 +1,6 @@
 ## Agenda
 * adding tests to standard PyWPS distribution #197
-* #183
+* issue #183 https://github.com/geopython/pywps/issues/183 and #185 https://github.com/geopython/pywps/issues/185
 * incubation
 
 ## Attending
