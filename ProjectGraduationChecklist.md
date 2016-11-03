@@ -10,7 +10,7 @@ Based on the [OSGeo Project Graduation Checklist version 2.0](http://www.osgeo.o
 
 The project has demonstrated that it has an open, active and healthy user and developer community:
 
-- [ ] Open: projects are expected to function in an open and public manner and include:
+- [x] Open: projects are expected to function in an open and public manner and include:
 - [x] Open source license(s),
  - code: [MIT](https://github.com/geopython/pywps/blob/master/LICENSE.txt)
  - docs: [Attribution 4.0 International (CC BY 4.0)](https://github.com/geopython/pywps/blob/master/docs/conf.py#L29)
@@ -19,6 +19,7 @@ The project has demonstrated that it has an open, active and healthy user and de
  - [IRC](irc://freenode.net/#geopython)
  - [Google+](https://plus.google.com/u/0/communities/103965491493827721776)
  - [Twitter](https://twitter.com/pywps)
+ - [Gitter](https://gitter.im/geopython/pywps)
 - [x] Open decision making process.
  - A [Project Steering Committee](http://pywps.org/development/psc.html) has been formed which implements [RFC1](http://pywps.org/development/rfcs/rfc-1.html). A process for Request for Comments (RFC) for significant changes to the source code has been articulated and [in operation](http://pywps.org/development/rfcs).
 
@@ -32,17 +33,19 @@ The project has demonstrated that it has an open, active and healthy user and de
 
 We need to ensure that the project owns or otherwise has obtained the ability to release the project code by completing the following steps:
 
-- [ ] All project source code is available under an Open Source
-- [ ] Project documentation is available under an open license (e.g. Creative Commons)
-- [ ] The project code, documentation and data has been adequately vetted to assure it is all properly licensed, and a copyright notice (As per a Provenance Review)
-- [ ] The project maintains a list of all copyright holders identified in the Provenance Review Document.
-- [ ]  All code contributors have agreed to abide by the project's license policy, and this agreement has been documented and archived.
+- [x] All project source code is available under an Open Source license
+- [x] Project documentation is available under an open license (e.g. Creative Commons)
+- [ ] The project code, documentation and data has been adequately vetted to assure it is all properly licensed, and a copyright notice (As per a Provenance Review) TODO/TBD
+- [ ] The project maintains a list of all copyright holders identified in the Provenance Review Document TODO/TBD
+- [ ]  All code contributors have agreed to abide by the project's license policy, and this agreement has been documented and archived. TODO/TBD
 
 ## Processes
 
-- [ ] The project has code under configuration management (Eg, subversion, git.)
-- [ ] The project uses an issue tracker and keeps the status of the issue tracker up to date
-- [ ] The project has documented its management processes.  This is typically done within a Developers Guide or Project Management Plan.
+- [x] The project has code under configuration management (Eg, subversion, git.)
+ - Git: https://github.com/geopython/pywps.git
+- [x] The project uses an issue tracker and keeps the status of the issue tracker up to date
+ - GitHub issues: https://github.com/geopython/pywps/issues
+- [ ] The project has documented its management processes.  This is typically done within a Developers Guide or Project Management Plan. TODO/TBD
  - [ ] The project has a suitable open governance policy ensuring decisions are made, documented and adhered to in a public manner. This typically means a Project Management Committee has been established with a process for adding new members. A robust Project Management Committee will typically draw upon developers, users and key stakeholders from multiple organisations as there will be a greater variety of technical visions and the project is more resilient to a sponsor leaving.
  - [ ] The project uses public communication channels for decision making to maintain transparency.
         E.g. archived email list(s), archived IRC channel(s), public issue tracker.
