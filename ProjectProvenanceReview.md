@@ -28,7 +28,9 @@ needed) and confirm that the information is correct.  The associated ticket is [
 
 This review is based on the PyWPS stable branch ([pywps-3.2](https://github.com/geopython/pywps/tree/pywps-3.2)).  While PyWPS 4 is near final, we choose review the stable code.
 
-A typical PyWPS header can be found in TBD
+A typical PyWPS header can be found in https://github.com/geopython/pywps/blob/master/setup.py#L1-L5.
+
+In October 2016, a license header sweep was implemented for both [master](https://github.com/geopython/pywps/pull/193) and [pywps-3.2](https://github.com/geopython/pywps/pull/192) branches.
 
 ## <a name="source"></a>3a. Source Code
 
