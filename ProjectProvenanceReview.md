@@ -131,4 +131,5 @@ This list is of essentially everyone who would need to agree to relicense the pr
 A list of contributors can be found in [#124](../issues/124).
 
 # <a name="further-issues"></a>6. Further Issues
-*List or reference a list of any outstanding issues not already listed above. Typically link to issues in project's issue tracker.*
+
+None at this time.
