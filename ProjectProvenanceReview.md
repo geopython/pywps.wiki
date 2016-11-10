@@ -100,6 +100,11 @@ In October 2016, a license header sweep was implemented for both [master](https:
 
 ## <a name="docs"></a>3b. Documentation
 
+Documentation is expected to be under a license such as Creative Commons by Attribution:
+
+- Docs are in https://github.com/geopython/pywps/blob/pywps-3.2/docs
+- licensed under a Creative Commons Attribution 4.0 International License: https://github.com/geopython/pywps/blob/pywps-3.2/docs/conf.py#L49
+
 ## <a name="data"></a>3c. Data
 
 No data is included as part of the source code.
