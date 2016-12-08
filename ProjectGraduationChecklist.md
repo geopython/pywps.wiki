@@ -4,6 +4,10 @@ Based on the [OSGeo Project Graduation Checklist version 2.0](http://www.osgeo.o
 
 **Creation Date**: 05 March 2016
 
+# Overview
+
+This checklist is based on the PyWPS stable branch (pywps-3.2). While PyWPS 4 is near final, we choose to checklist against the stable branch.
+
 # Incubation Checklist
 
 ## Open
