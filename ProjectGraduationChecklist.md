@@ -6,7 +6,7 @@ Based on the [OSGeo Project Graduation Checklist version 2.0](http://www.osgeo.o
 
 # Overview
 
-This checklist is based on the PyWPS stable branch (pywps-3.2). While PyWPS 4 is near final, we choose to checklist against the stable branch.
+This checklist is based on the PyWPS stable branch ([pywps-3.2](https://github.com/geopython/pywps/tree/pywps-3.2)). While PyWPS 4 is near final, we choose to checklist against the stable branch.
 
 # Incubation Checklist
 
@@ -16,8 +16,8 @@ The project has demonstrated that it has an open, active and healthy user and de
 
 - [x] Open: projects are expected to function in an open and public manner and include:
 - [x] Open source license(s),
- - code: [MIT](https://github.com/geopython/pywps/blob/master/LICENSE.txt)
- - docs: [Attribution 4.0 International (CC BY 4.0)](https://github.com/geopython/pywps/blob/master/docs/conf.py#L29)
+ - code: [GNU GPL 2](https://github.com/geopython/pywps/blob/pywps-3.2/LICENSE)
+ - docs: [Attribution 4.0 International (CC BY 4.0)](https://github.com/geopython/pywps/blob/pywps-3.2/docs/conf.py#L49)
 - [x] Open communication channels,
  - [Mailing list](https://lists.osgeo.org/cgi-bin/mailman/listinfo/pywps-dev)
  - [IRC](irc://freenode.net/#geopython)
@@ -25,7 +25,7 @@ The project has demonstrated that it has an open, active and healthy user and de
  - [Twitter](https://twitter.com/pywps)
  - [Gitter](https://gitter.im/geopython/pywps)
 - [x] Open decision making process.
- - A [Project Steering Committee](http://pywps.org/development/psc.html) has been formed which implements [RFC1](http://pywps.org/development/rfcs/rfc-1.html). A process for Request for Comments (RFC) for significant changes to the source code has been articulated and [in operation](http://pywps.org/development/rfcs).
+ - A [Project Steering Committee](http://pywps.org/development/psc.html) exists which implements [RFC1](http://pywps.org/development/rfcs/rfc-1.html). A process for Request for Comments (RFC) for significant changes to the source code has been articulated and [in operation](http://pywps.org/development/rfcs).
 
 - [ ] Active and healthy community:
  - [ ] The project should have a community of developers and users who actively collaborate and support each other in a healthy way. Eg. collaboration on project activities such as testing, release and feature development.
