@@ -1,5 +1,5 @@
-# PyWPS-4.0.0-rc3
-2016-12-02
+# PyWPS-4.0.0
+2016-12-07
 
 Issues, and fixes. There are no new featuers for this release
 * #178 - uncomplete process response
