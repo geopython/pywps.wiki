@@ -7,7 +7,7 @@ We would like to offer several ideas, that intend to extend the current function
 
 For more details on the PyWPS project, please join our [mailing list](http://lists.osgeo.org/cgi-bin/mailman/listinfo/pywps-dev).
 
-## GSOC 2017 ideas
+## GSoC 2017 ideas
 
 ### Database output storage - PostGIS
 
