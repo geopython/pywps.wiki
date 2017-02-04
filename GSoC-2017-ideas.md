@@ -49,7 +49,7 @@ As part of MapServer OWS publishing, if a metadata document is available, PyWPS 
 
 Having a rich publishing workflow to data and metadata services from PyWPS makes this workflow really attractive to so many downstream possibilities (GeoNode, QGIS) either directly in Python or via WPS proper.
 
-**Mentor name:** Jonas Eberle, jonas.eberle gmx de
+**Mentor name:** Jonas Eberle, jonas.eberle gmx de and Luís de Sousa, luis.de.sousa protonmail ch
 
 **Required skills:** Python intermediate coder with user experience in [MapServer](http://mapserver.org), awareness of [pycsw](http://pycsw.org) and [OGC Web services](http://opengeospatial.org),
 
@@ -133,4 +133,4 @@ PyWPS supports the OGC Web Processing Service 1.0.0. We would like to add suppor
 
 **Required skills:** Python intermediate coder with experience in XML and [lxml](http://lxml.de), awareness of [OGC OWS services](http://opengeospatial.org).
 
-**Mentors name:** Luís de Sousa, luis.de.sousa protonmail ch  and Jachym Cepicky, jachym.cepicky gmail com
+**Mentors names:** Luís de Sousa, luis.de.sousa protonmail ch  and Jachym Cepicky, jachym.cepicky gmail com
