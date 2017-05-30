@@ -1,4 +1,4 @@
-* [PSC Meeting (2016-06-08)](Meeting-2017-06-08)
+* [PSC Meeting (2017-06-08)](Meeting-2017-06-08)
 * [PSC Meeting (2016-08-04)](Meeting-2016-08-04)
 * [PSC Meeting (2016-07-07)](Meeting-2016-07-07)
 * [PSC Meeting (2016-06-09)](Meeting-2016-06-09)
