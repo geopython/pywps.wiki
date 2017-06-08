@@ -44,9 +44,9 @@ We need to ensure that the project owns or otherwise has obtained the ability to
 
 - [x] All project source code is available under an Open Source license
 - [x] Project documentation is available under an open license (e.g. Creative Commons)
-- [x] The project code, documentation and data has been adequately vetted to assure it is all properly licensed, and a copyright notice (As per a Provenance Review.  See [Provenance Review](https://github.com/geopython/pywps/wiki/ProjectProvenanceReview)
-- [x] The project maintains a list of all copyright holders identified in the Provenance Review Document.  See https://github.com/geopython/pywps/wiki/ProjectProvenanceReview#5-copyright-holders--committers
-- [x]  All code contributors have agreed to abide by the project's license policy, and this agreement has been documented and archived. See https://github.com/geopython/pywps/issues/124
+- [x] The project code, documentation and data has been adequately vetted to assure it is all properly licensed, and a copyright notice (As per a Provenance Review).  **See [Provenance Review](https://github.com/geopython/pywps/wiki/ProjectProvenanceReview)**
+- [x] The project maintains a list of all copyright holders identified in the Provenance Review Document.  **See https://github.com/geopython/pywps/wiki/ProjectProvenanceReview#5-copyright-holders--committers**
+- [x]  All code contributors have agreed to abide by the project's license policy, and this agreement has been documented and archived. **See https://github.com/geopython/pywps/issues/124**
 
 ## Processes
 
@@ -56,26 +56,25 @@ We need to ensure that the project owns or otherwise has obtained the ability to
  - GitHub issues: https://github.com/geopython/pywps/issues
 - [x] The project has documented its management processes.  This is typically done within a Developers Guide or Project Management Plan.
  - Developer's Guide at ReadTheDocs: http://pywps.readthedocs.io/en/latest/development.html
-- [ ] The project has a suitable open governance policy ensuring decisions are made, documented and adhered to in a public manner. This typically means a Project Management Committee has been established with a process for adding new members. A robust Project Management Committee will typically draw upon developers, users and key stakeholders from multiple organisations as there will be a greater variety of technical visions and the project is more resilient to a sponsor leaving.
- - [ ] The project uses public communication channels for decision making to maintain transparency.
-        E.g. archived email list(s), archived IRC channel(s), public issue tracker.
+- [x] The project has a suitable open governance policy ensuring decisions are made, documented and adhered to in a public manner. This typically means a Project Management Committee has been established with a process for adding new members. A robust Project Management Committee will typically draw upon developers, users and key stakeholders from multiple organisations as there will be a greater variety of technical visions and the project is more resilient to a sponsor leaving.  **A [PSC](http://pywps.org/development/psc.html) as well an [RFC](http://pywps.org/development/rfcs/) framework exist.**
+ - [x] The project uses public communication channels for decision making to maintain transparency.  **Yes, PyWPS mailing list, IRC Channel, Gitter channel and GitHub issue tracker/wiki.  See http://pywps.org/community/ for more info**.
 
 ## Documentation
 
 - [x] The project has user documentation:
  - [x] Including sufficient detail to guide a new user through performing the core functionality provided by the application.
 - [ ] The project has developer documentation:
- - [ ] Including checkout and build instructions.
- - [ ] Including commented code, ideally published for developer use. Examples: javadocs for Java applications, or Sphinx documentation for Python 
- - [ ] Providing sufficient detail for an experienced programmer to contribute patches or a new module in accordance with the project's programming conventions.
+ - [ ] Including checkout and build instructions. TODO/TBD
+ - [ ] Including commented code, ideally published for developer use. Examples: javadocs for Java applications, or Sphinx documentation for Python TODO/TBD
+ - [x] Providing sufficient detail for an experienced programmer to contribute patches or a new module in accordance with the project's programming conventions.  **Yes, see https://github.com/geopython/pywps/blob/develop/CONTRIBUTING.rst**
 
 ## Release Procedure
 In order to maintain a consistent level of quality, the project should follow defined release and testing processes.
 
 - [ ] The project follows a defined release process:
- - [ ] Which includes execution of the testing process before releasing a stable release.
-- [ ] The project follows a documented testing process. Ideally, this includes both automated and manual testing. Ideally this includes documented conformance to set quality goals, such as reporting Percentage Code Coverage of Unit Tests.
-- [ ] Release and testing processes provide sufficient detail for an experienced programmer to follow.
+ - [ ] Which includes execution of the testing process before releasing a stable release TODO/TBD
+- [ ] The project follows a documented testing process. Ideally, this includes both automated and manual testing. Ideally this includes documented conformance to set quality goals, such as reporting Percentage Code Coverage of Unit Tests TODO/TBD
+- [ ] Release and testing processes provide sufficient detail for an experienced programmer to follow TODO/TBD
 
 # OSGeo Committees and Community
 The OSGeo Foundation is made up of a number of committees, projects and local chapters. This section gathers up information these groups have requested from OSGeo projects. These expectations are not mandatory requirements before graduation, but a project should be prepared to address them in order to be considered a good OSGeo citizen.
@@ -84,7 +83,7 @@ The OSGeo Foundation is made up of a number of committees, projects and local ch
 The OSGeo Board holds ultimate responsibility for all OSGeo activities. The Board requests:
 
 - [ ] A project provide a Project Officer as primary contact 
-
+ - TODO/TBD: select a project officer?
  - The Project Officer should be listed at Officers and Board of Directors and Contacts
  - This person is established when the incubation committee recommends the project for graduation
  - Your community can change the project officer as needed
@@ -99,11 +98,13 @@ Access to OSGeo's Marketing_Committee and associated Marketing Pipeline is one o
  - Logo
  - Graphical Image
 
-- [ ] Ideally, stable version(s) of executable applications are bundled with appropriate distributions.  In most cases, this will at least include OSGeo-Live, but may also include DebianGIS, UbuntuGIS, and/or osgeo4w, ms4w, etc.)
+ TODO/TBD: update/fix OSGeo Live
+
+- [ ] Ideally, stable version(s) of executable applications are bundled with appropriate distributions.  In most cases, this will at least include OSGeo-Live, but may also include DebianGIS, UbuntuGIS, and/or osgeo4w, ms4w, etc.) TODO/TBD
 
 ## Projects
 
-- [ ] Projects do not exist in isolation; and are expected to communicate and collaborate on key issues.
+- [ ] Projects do not exist in isolation; and are expected to communicate and collaborate on key issues. TODO/TBD
 
 As an example the PostGIS release procedure asks that the release be checked with MapServer, GeoServer and others.
 
