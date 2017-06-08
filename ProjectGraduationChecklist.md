@@ -49,7 +49,8 @@ We need to ensure that the project owns or otherwise has obtained the ability to
  - Git: https://github.com/geopython/pywps.git
 - [x] The project uses an issue tracker and keeps the status of the issue tracker up to date
  - GitHub issues: https://github.com/geopython/pywps/issues
-- [ ] The project has documented its management processes.  This is typically done within a Developers Guide or Project Management Plan. TODO/TBD
+- [x] The project has documented its management processes.  This is typically done within a Developers Guide or Project Management Plan.
+  - Developer's Guide at ReadTheDocs: http://pywps.readthedocs.io/en/latest/development.html
  - [ ] The project has a suitable open governance policy ensuring decisions are made, documented and adhered to in a public manner. This typically means a Project Management Committee has been established with a process for adding new members. A robust Project Management Committee will typically draw upon developers, users and key stakeholders from multiple organisations as there will be a greater variety of technical visions and the project is more resilient to a sponsor leaving.
  - [ ] The project uses public communication channels for decision making to maintain transparency.
         E.g. archived email list(s), archived IRC channel(s), public issue tracker.
