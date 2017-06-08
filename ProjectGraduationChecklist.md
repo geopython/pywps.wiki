@@ -29,9 +29,14 @@ The project has demonstrated that it has an open, active and healthy user and de
 
 - [ ] Active and healthy community:
  - [ ] The project should have a community of developers and users who actively collaborate and support each other in a healthy way. Eg. collaboration on project activities such as testing, release and feature development.
-  - TODO/TBD
- - [ ] Long term viability of the project is demonstrated by showing participation and direction from multiple developers, who come from multiple organisations. Eg. The project is resilient enough to sustain loss of a developer or supporting organisation, often referred to as having a high bus factor. Decisions are made openly instead of behind closed doors, which empowers all developers to take ownership of the project and facilitates spreading of knowledge between current and future team members.
-  - TODO/TBD
+ - TODO/TBD: release plans, release packaging, roadmap? Other?
+ - Bugs and features on GitHub at https://github.com/geopython/pywps/issues
+ - http://pywps.org/community provides an avenue for community evolution
+
+ - [x] Long term viability of the project is demonstrated by showing participation and direction from multiple developers, who come from multiple organisations. Eg. The project is resilient enough to sustain loss of a developer or supporting organisation, often referred to as having a high bus factor. Decisions are made openly instead of behind closed doors, which empowers all developers to take ownership of the project and facilitates spreading of knowledge between current and future team members.
+  - PyWPS has numerous [core contributors](https://github.com/geopython/pywps/blob/develop/CONTRIBUTORS.md) as well as [additional contributors over time](https://github.com/geopython/pywps/graphs/contributors)
+  - Some statistics (including number of contributors) for the project can be found at https://www.openhub.net/p/pywps
+  - Professional services can be found at the [OSGeo Service Provider Directory](http://www.osgeo.org/search_profile?SET=1&MUL_TECH%5B%5D=00113)
 
 ## Copyright and License
 
@@ -39,9 +44,9 @@ We need to ensure that the project owns or otherwise has obtained the ability to
 
 - [x] All project source code is available under an Open Source license
 - [x] Project documentation is available under an open license (e.g. Creative Commons)
-- [ ] The project code, documentation and data has been adequately vetted to assure it is all properly licensed, and a copyright notice (As per a Provenance Review) TODO/TBD
-- [ ] The project maintains a list of all copyright holders identified in the Provenance Review Document TODO/TBD
-- [ ]  All code contributors have agreed to abide by the project's license policy, and this agreement has been documented and archived. TODO/TBD
+- [x] The project code, documentation and data has been adequately vetted to assure it is all properly licensed, and a copyright notice (As per a Provenance Review.  See [Provenance Review](https://github.com/geopython/pywps/wiki/ProjectProvenanceReview)
+- [x] The project maintains a list of all copyright holders identified in the Provenance Review Document.  See https://github.com/geopython/pywps/wiki/ProjectProvenanceReview#5-copyright-holders--committers
+- [x]  All code contributors have agreed to abide by the project's license policy, and this agreement has been documented and archived. See https://github.com/geopython/pywps/issues/124
 
 ## Processes
 
