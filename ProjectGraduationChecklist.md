@@ -29,9 +29,9 @@ The project has demonstrated that it has an open, active and healthy user and de
 
 - [ ] Active and healthy community:
  - [ ] The project should have a community of developers and users who actively collaborate and support each other in a healthy way. Eg. collaboration on project activities such as testing, release and feature development.
-  - TBD
+  - TODO/TBD
  - [ ] Long term viability of the project is demonstrated by showing participation and direction from multiple developers, who come from multiple organisations. Eg. The project is resilient enough to sustain loss of a developer or supporting organisation, often referred to as having a high bus factor. Decisions are made openly instead of behind closed doors, which empowers all developers to take ownership of the project and facilitates spreading of knowledge between current and future team members.
-  - TBD
+  - TODO/TBD
 
 ## Copyright and License
 
