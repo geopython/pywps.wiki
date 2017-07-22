@@ -10,6 +10,7 @@ Marne-la-Valée, France, FOSS4G-Europe
 * @ldesousa
 
 # Things discussed
+
 * Process sandboxing (or containerising")
 * PyWPS t-shirts and stickers
 * Integration with QGis Server and Lizmap
@@ -23,6 +24,7 @@ Marne-la-Valée, France, FOSS4G-Europe
    * Now only API documentation missing
 * Tested initial sections in [pywps-workshop](https://github.com/PyWPS/pywps-workshop) within OSGeo-Live
 * Filled in OSGeo software form
+* Generalised [student project ideas](https://github.com/geopython/pywps/wiki/Sutdent-project-ideas) page
 * Issues closed in pywps: 
    * [#282](https://github.com/geopython/pywps/issues/282)
    * [#267](https://github.com/geopython/pywps/issues/267)
