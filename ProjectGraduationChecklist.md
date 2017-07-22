@@ -84,8 +84,9 @@ The OSGeo Foundation is made up of a number of committees, projects and local ch
 ## Board
 The OSGeo Board holds ultimate responsibility for all OSGeo activities. The Board requests:
 
-- [ ] A project provide a Project Officer as primary contact 
- - TODO/TBD: select a project officer?
+- [X] A project provide a Project Officer as primary contact 
+ - select a project officer
+   `jachym.cepicky at gmail com`
  - The Project Officer should be listed at Officers and Board of Directors and Contacts
  - This person is established when the incubation committee recommends the project for graduation
  - Your community can change the project officer as needed
@@ -94,15 +95,20 @@ The OSGeo Board holds ultimate responsibility for all OSGeo activities. The Boar
 ## Marketing
 Access to OSGeo's Marketing_Committee and associated Marketing Pipeline is one of the key benefits of joining the OSGeo foundation. The Marketing Committee requests:
 
-- [ ] Marketing artefacts have been created about the project in line with the incubation criteria listed in the OSGeo Marketing Committee's Marketing Artefacts. This lists the documentation requirements for OSGeo-Live. Marketing Artefacts include:
+- [x] Marketing artefacts have been created about the project in line with the incubation criteria listed in the OSGeo Marketing Committee's Marketing Artefacts. This lists the documentation requirements for OSGeo-Live. Marketing Artefacts include:
  - Application 
  - Application Quick Start
  - Logo
  - Graphical Image
 
+ * PyWPS has stickers, t-shirts, logo
+ * The materials for OSGeo-Live are available as of OSGeo-Live 10.5.
+
  TODO/TBD: update/fix OSGeo Live
 
-- [ ] Ideally, stable version(s) of executable applications are bundled with appropriate distributions.  In most cases, this will at least include OSGeo-Live, but may also include DebianGIS, UbuntuGIS, and/or osgeo4w, ms4w, etc.) TODO/TBD
+- [X] Ideally, stable version(s) of executable applications are bundled with appropriate distributions.  In most cases, this will at least include OSGeo-Live, but may also include DebianGIS, UbuntuGIS, and/or osgeo4w, ms4w, etc.)
+
+* PyWPS 4.0 is available from PyPI and version 3 is pre-installed in OSGeo-Live 10.5. PyWPS 4.0 will be bundled with OSGeo-Live 11.
 
 ## Projects
 
