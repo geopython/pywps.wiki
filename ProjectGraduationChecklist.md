@@ -16,7 +16,7 @@ The project has demonstrated that it has an open, active and healthy user and de
 
 - [x] Open: projects are expected to function in an open and public manner and include:
 - [x] Open source license(s),
- - code: [GNU GPL 2](https://github.com/geopython/pywps/blob/pywps-3.2/LICENSE)
+ - code: [MIT](https://github.com/geopython/pywps/blob/master/LICENSE.txt) (for previous version of PyWPS it was [GNU GPL 2](https://github.com/geopython/pywps/blob/pywps-3.2/LICENSE))
  - docs: [Attribution 4.0 International (CC BY 4.0)](https://github.com/geopython/pywps/blob/pywps-3.2/docs/conf.py#L49)
 - [x] Open communication channels,
  - [Mailing list](https://lists.osgeo.org/cgi-bin/mailman/listinfo/pywps-dev)
@@ -27,12 +27,9 @@ The project has demonstrated that it has an open, active and healthy user and de
 - [x] Open decision making process.
  - A [Project Steering Committee](http://pywps.org/development/psc.html) exists which implements [RFC1](http://pywps.org/development/rfcs/rfc-1.html). A process for Request for Comments (RFC) for significant changes to the source code has been articulated and [in operation](http://pywps.org/development/rfcs).
 
-- [ ] Active and healthy community:
- - [ ] The project should have a community of developers and users who actively collaborate and support each other in a healthy way. Eg. collaboration on project activities such as testing, release and feature development.
- - TODO/TBD: release plans, release packaging, roadmap? Other?
- - Bugs and features on GitHub at https://github.com/geopython/pywps/issues
- - http://pywps.org/community provides an avenue for community evolution
-
+- [x] Active and healthy community:
+ - [x] The project should have a community of developers and users who actively collaborate and support each other in a healthy way. Eg. collaboration on project activities such as testing, release and feature development.
+     PyWPS developers do attend regularly events such as FOSS4G conferences, giving talks and workshops. We also do actively attend code sprints organised by OSGeo or self-organised. We have regular meetings (using Hangout) and we are constantly in contact to analyse and deside on code contributions and new features development. Several developers have been successful Google Summer of Code mentors and continue to promote GSoC projects within our community. See http://pywps.org/community for more details.
  - [x] Long term viability of the project is demonstrated by showing participation and direction from multiple developers, who come from multiple organisations. Eg. The project is resilient enough to sustain loss of a developer or supporting organisation, often referred to as having a high bus factor. Decisions are made openly instead of behind closed doors, which empowers all developers to take ownership of the project and facilitates spreading of knowledge between current and future team members.
   - PyWPS has numerous [core contributors](https://github.com/geopython/pywps/blob/develop/CONTRIBUTORS.md) as well as [additional contributors over time](https://github.com/geopython/pywps/graphs/contributors)
   - Some statistics (including number of contributors) for the project can be found at https://www.openhub.net/p/pywps
