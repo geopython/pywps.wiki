@@ -20,20 +20,20 @@ Marne-la-Valée, France, FOSS4G-Europe
 # Things done
 
 * Complete run-down of the [Project Graduation Checklist](https://github.com/geopython/pywps/wiki/ProjectGraduationChecklist)
- * Now only API documentation missing
+   * Now only API documentation missing
 * Tested initial sections in [pywps-workshop]() within OSGeo-Live
 * Filled in OSGeo software form
 * Issues closed in pywps: 
- * #282
+   * #282
 * Issues closed in pywps-flask: 
- * [#33](https://github.com/geopython/pywps-flask/issues/33)
+   * [#33](https://github.com/geopython/pywps-flask/issues/33)
  * [#35](https://github.com/geopython/pywps-flask/issues/35)
 
 # Ideas to follow up
 
 * More students!
- - Support better GSoC and professors like Martin Landa
+   - Support better GSoC and professors like Martin Landa
 * Code Sprint with 3Liz
- - To facilitate the integration with Lizmap
+   - To facilitate the integration with Lizmap
 
 
