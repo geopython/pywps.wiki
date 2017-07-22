@@ -24,10 +24,11 @@ Marne-la-Valée, France, FOSS4G-Europe
 * Tested initial sections in [pywps-workshop](https://github.com/PyWPS/pywps-workshop) within OSGeo-Live
 * Filled in OSGeo software form
 * Issues closed in pywps: 
-   * #282
+   * [#282](https://github.com/geopython/pywps/issues/282)
+   * [#267](https://github.com/geopython/pywps/issues/267)
 * Issues closed in pywps-flask: 
-   * [#33](https://github.com/geopython/pywps-flask/issues/33)
    * [#35](https://github.com/geopython/pywps-flask/issues/35)
+   * [#33](https://github.com/geopython/pywps-flask/issues/33)
 
 # Ideas to follow up
 
