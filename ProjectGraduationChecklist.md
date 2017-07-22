@@ -61,7 +61,7 @@ We need to ensure that the project owns or otherwise has obtained the ability to
 - [x] The project has user documentation:
  - [x] Including sufficient detail to guide a new user through performing the core functionality provided by the application.
 - [ ] The project has developer documentation:
- - [ ] Including checkout and build instructions. TODO/TBD
+ - [x] Including checkout and build instructions. see http://pywps.readthedocs.io/en/latest/development.html
  - [ ] Including commented code, ideally published for developer use. Examples: javadocs for Java applications, or Sphinx documentation for Python TODO/TBD
  - [x] Providing sufficient detail for an experienced programmer to contribute patches or a new module in accordance with the project's programming conventions.  **Yes, see https://github.com/geopython/pywps/blob/develop/CONTRIBUTING.rst**
 
@@ -69,9 +69,14 @@ We need to ensure that the project owns or otherwise has obtained the ability to
 In order to maintain a consistent level of quality, the project should follow defined release and testing processes.
 
 - [ ] The project follows a defined release process:
- - [ ] Which includes execution of the testing process before releasing a stable release TODO/TBD
-- [ ] The project follows a documented testing process. Ideally, this includes both automated and manual testing. Ideally this includes documented conformance to set quality goals, such as reporting Percentage Code Coverage of Unit Tests TODO/TBD
-- [ ] Release and testing processes provide sufficient detail for an experienced programmer to follow TODO/TBD
+ - [x] Which includes execution of the testing process before releasing a stable release
+   * We are using [Travis CI](https://travis-ci.org/geopython/pywps) services up and running. This is also described in our [RELEASE-howto.md](https://github.com/geopython/pywps/blob/develop/RELEASE-howto.md) file.
+- [x] The project follows a documented testing process. Ideally, this includes both automated and manual testing. Ideally this includes documented conformance to set quality goals, such as reporting Percentage Code. 
+   * Automatic coverage service is set up https://coveralls.io/github/geopython/pywps?branch=master
+   * Instructions for manual coverage check are in the README.md
+   * Developers are instructed in the [README.md](https://github.com/geopython/pywps/blob/develop/README.md#run-tests) as well as [CONTRIBUTING.rst](https://github.com/geopython/pywps/edit/develop/CONTRIBUTING.rst) instructions file
+- [x] Release and testing processes provide sufficient detail for an experienced programmer to follow
+  * Everything is described in the [RELEASE-howto.md](https://github.com/geopython/pywps/blob/develop/RELEASE-howto.md) and approved by the PSC
 
 # OSGeo Committees and Community
 The OSGeo Foundation is made up of a number of committees, projects and local chapters. This section gathers up information these groups have requested from OSGeo projects. These expectations are not mandatory requirements before graduation, but a project should be prepared to address them in order to be considered a good OSGeo citizen.
