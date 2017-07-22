@@ -1,13 +1,13 @@
 ## General info
 [PyWPS](http://pywps.wald.intevation.org) is one of the oldest implementations of the [OGC WPS](http://opengeospatial.org/standards/wps) standard on the server side, written in the Python programming language.
 
-Through time, the (geo-)Python environment has changed a lot which led the development team to rewrite PyWPS from scratch, resulting in the 4.0.0 release late last year.
+Through time, the (geo-)Python environment has changed a lot which led the development team to rewrite PyWPS from scratch, resulting in the 4.0.0 release in late 2016.
 
-We would like to offer several ideas, that intend to extend the current functionality provided by PyWPS. We are aware that users seek these new functionalities.
+We would like to offer several ideas, that intend to extend the current functionality provided by PyWPS. We are aware that users seek these new functionalities. Each of the ideas listed below provide the contents for BSc and MSc thesis and to the Google Summer of Code (GSoC). 
 
-For more details on the PyWPS project, please join our [mailing list](http://lists.osgeo.org/cgi-bin/mailman/listinfo/pywps-dev).
+For more details on these projects ideas, or on the PyWPS project itself, please join our [mailing list](http://lists.osgeo.org/cgi-bin/mailman/listinfo/pywps-dev).
 
-## GSoC 2017 ideas
+## Project ideas
 
 ### Database output storage - PostGIS
 
