@@ -5,5 +5,6 @@
 * [PSC Meeting (2016-03-10)](Meeting-2016-03-10)
 
 # Code sprints
-* [2016 GeoPython, Basel](Sprint-2016-Basel)
+* [FOSS4G-Europe 2017, Marne-la-Valée](https://github.com/geopython/pywps/wiki/Code-Sprint-2017-Marne-la-Val%C3%A9e)
 * [FOSS4G2016, Bonn](Sprint-2016-Bonn)
+* [2016 GeoPython, Basel](Sprint-2016-Basel)
