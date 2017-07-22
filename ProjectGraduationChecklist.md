@@ -68,7 +68,7 @@ We need to ensure that the project owns or otherwise has obtained the ability to
 ## Release Procedure
 In order to maintain a consistent level of quality, the project should follow defined release and testing processes.
 
-- [ ] The project follows a defined release process:
+- [x] The project follows a defined release process:
  - [x] Which includes execution of the testing process before releasing a stable release
    * We are using [Travis CI](https://travis-ci.org/geopython/pywps) services up and running. This is also described in our [RELEASE-howto.md](https://github.com/geopython/pywps/blob/develop/RELEASE-howto.md) file.
 - [x] The project follows a documented testing process. Ideally, this includes both automated and manual testing. Ideally this includes documented conformance to set quality goals, such as reporting Percentage Code. 
