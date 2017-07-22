@@ -108,23 +108,25 @@ Access to OSGeo's Marketing_Committee and associated Marketing Pipeline is one o
 
 - [X] Ideally, stable version(s) of executable applications are bundled with appropriate distributions.  In most cases, this will at least include OSGeo-Live, but may also include DebianGIS, UbuntuGIS, and/or osgeo4w, ms4w, etc.)
 
-* PyWPS 4.0 is available from PyPI and version 3 is pre-installed in OSGeo-Live 10.5. PyWPS 4.0 will be bundled with OSGeo-Live 11.
+* PyWPS 4.0 is available from PyPI and version 3 is pre-installed in OSGeo-Live 10.5. PyWPS 4.0 will be bundled with OSGeo-Live 11.x and OSGeo-Live 12.
 
 ## Projects
 
-- [ ] Projects do not exist in isolation; and are expected to communicate and collaborate on key issues. TODO/TBD
+- [x] Projects do not exist in isolation; and are expected to communicate and collaborate on key issues.
 
-As an example the PostGIS release procedure asks that the release be checked with MapServer, GeoServer and others.
+  * PyWPS PSC is in contact with 3Liz to facilitate the integration of PyWPS with Lizmap and QGIS-Server
+  * PyWPS integrates GRASS GIS tools. It's recently supported by GRASS graphical modeler as output option
+  * We are integrating support for MapServer and QGIS server as well as PostGIS projects in the GSoC program.
 
 ## SAC
 
 The System Administration Committee is available to help with infrastructure and facilities. Information for this committee is collected as part of the Project Graduation Checklist.
 
 - The following should be set up:
- - [ ] A http://projectname.osgeo.org domain name: **Not requested: the osgeo.org website should link to <http://pywps.org>**
+ - [x] A http://projectname.osgeo.org domain name: **Not requested: the osgeo.org website should link to <http://pywps.org>**
 
 - A project may optionally request SAC help to make use 
- - [ ] OSGeo issue tracker: **Not requested: PyWPS issues are managed on [GitHub](https://github.com/geopython/pywps/issues)**
+ - [x] OSGeo issue tracker: **Not requested: PyWPS issues are managed on [GitHub](https://github.com/geopython/pywps/issues)**
  - [x] OSGeo mailing list: [exists already](https://lists.osgeo.org/cgi-bin/mailman/listinfo/pywps-dev)
- - [ ] OSGeo svn: **Not requested: PyWPS source code is managed on [GitHub](https://github.com/geopython/pywps)**
- - [ ] http://downloads.osgeo.org: **Not requested: PyWPS releases are made available on [GitHub](https://github.com/geopython/pywps/releases)**
+ - [ x OSGeo svn: **Not requested: PyWPS source code is managed on [GitHub](https://github.com/geopython/pywps)**
+ - [x] http://downloads.osgeo.org: **Not requested: PyWPS releases are made available on [GitHub](https://github.com/geopython/pywps/releases)**
