@@ -11,11 +11,11 @@ Marne-la-Valée, France, FOSS4G-Europe
 
 # Things discussed
 
-* Process sandboxing (or containerising")
+* Process sandboxing (or "containerising")
 * PyWPS t-shirts and stickers
 * Integration with QGis Server and Lizmap
 * Alternative logging - through logging abstraction
-* OSGeo accreditation
+* OSGeo graduation
 * Inclusion in OSGeo-Live
 
 # Things done
@@ -37,6 +37,6 @@ Marne-la-Valée, France, FOSS4G-Europe
 * More students!
    - Support better GSoC and professors like Martin Landa
 * Code Sprint with 3Liz
-   - To facilitate the integration with Lizmap
+   - To facilitate the integration with QGis Server
 
 
