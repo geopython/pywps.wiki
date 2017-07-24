@@ -61,8 +61,8 @@ We need to ensure that the project owns or otherwise has obtained the ability to
 - [x] The project has user documentation:
  - [x] Including sufficient detail to guide a new user through performing the core functionality provided by the application.
 - [ ] The project has developer documentation:
- - [x] Including checkout and build instructions. see http://pywps.readthedocs.io/en/latest/development.html
- - [ ] Including commented code, ideally published for developer use. Examples: javadocs for Java applications, or Sphinx documentation for Python TODO/TBD
+ - [x] Including checkout and build instructions. **Yes, see http://pywps.readthedocs.io/en/latest/development.html**
+ - [x] Including commented code, ideally published for developer use. Examples: javadocs for Java applications, or Sphinx documentation for Python.  **Yes, see http://pywps.readthedocs.io/en/latest/api.html**
  - [x] Providing sufficient detail for an experienced programmer to contribute patches or a new module in accordance with the project's programming conventions.  **Yes, see https://github.com/geopython/pywps/blob/develop/CONTRIBUTING.rst**
 
 ## Release Procedure
