@@ -12,7 +12,8 @@ For more details, please join our [mailing list](http://lists.osgeo.org/cgi-bin/
 ### 1. WPS 2.0.0 implementation
 PyWPS supports OGC Web Processing Service 1.0.0. We would like to extend support for the newer version of the service: [WPS 2.0](http://opengeospatial.org/standards/wps). 
 
-**Mentor name:**  Jorge de Jesus, jorge.dejesus geocat net
+**Mentors:**  Jorge de Jesus, jorge.dejesus geocat net  
+Luís de Sousa, luis.de.sousa protonmail ch
 
 **Required skills:** Python intermediate coder with user experience in [lxml](http://lxml.de/), awareness of [OGC Web services](http://opengeospatial.org).
 
@@ -26,6 +27,6 @@ As part of MapServer OWS publishing, if a metadata document is available, PyWPS 
 
 Having a rich publishing workflow to data and metadata services from PyWPS is very attractive, with many downstream possibilities (GeoNode, QGIS), either directly in Python or via WPS proper.
 
-**Mentor name:** Luís de Sousa, luis.de.sousa protonmail ch
+**Mentors:** Luís de Sousa, luis.de.sousa protonmail ch; Jorge de Jesus, jorge.dejesus geocat net  
 
 **Required skills:** Python intermediate coder with user experience in [MapServer](http://mapserver.org), awareness of [pycsw](http://pycsw.org) and [OGC Web services](http://opengeospatial.org).
