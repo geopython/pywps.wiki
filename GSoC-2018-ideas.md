@@ -33,3 +33,13 @@ Luís de Sousa, luis.de.sousa protonmail ch
 Jorge de Jesus, jorge.dejesus geocat net  
 
 **Required skills:** Python intermediate coder with user experience in [MapServer](http://mapserver.org), awareness of [pycsw](http://pycsw.org) and [OGC Web services](http://opengeospatial.org).
+
+### 3. Preparing PyWPS for OSGeo-Live
+
+To ensure and increase the visibility of PyWPS on OSGeo-Live more work needs to be done. The current installation script and the overview and quickstart documents should be reviewed and extended with further examples and best practices. Furthermore basic processing examples and a web client need to be extended and developed to demonstrate the benefits of providing web-based processing services based on PyWPS for different aspects. 
+
+**Mentors:** 
+Jonas Eberle, jonas.eberle gmx de
+... open ...
+
+**Required skills:** Python as well as HTML/JavaScript intermediate coder, awareness of OGC Web Processing Service (WPS) standard, Knowledge of Unix bash scripting. 
