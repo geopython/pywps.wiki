@@ -34,6 +34,7 @@ Having a rich publishing workflow to data and metadata services from PyWPS is ve
 
 #### **Mentors** 
 Luís de Sousa, luis.de.sousa protonmail ch 
+
 Jorge de Jesus, jorge.dejesus geocat net  
 
 #### **Required skills** 
@@ -48,6 +49,7 @@ To ensure and increase the visibility of PyWPS on OSGeo-Live more work needs to 
 
 ####  **Mentors** 
 Jonas Eberle, jonas.eberle gmx de
+
 Luís de Sousa, luis.de.sousa protonmail ch
 
 ####  **Required skills** 
