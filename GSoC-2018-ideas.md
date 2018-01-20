@@ -33,8 +33,7 @@ As part of MapServer OWS publishing, if a metadata document is available, PyWPS 
 Having a rich publishing workflow to data and metadata services from PyWPS is very attractive, with many downstream possibilities (GeoNode, QGIS), either directly in Python or via WPS proper.
 
 #### **Mentors** 
-Luís de Sousa, luis.de.sousa protonmail ch 
-
+Luís de Sousa, luis.de.sousa protonmail ch   
 Jorge de Jesus, jorge.dejesus geocat net  
 
 #### **Required skills** 
@@ -48,8 +47,7 @@ The candidate will be examined with a set of questions focusing on the Python la
 To ensure and increase the visibility of PyWPS on OSGeo-Live more work needs to be done. The current installation script and the overview and quickstart documents should be reviewed and extended with further examples and best practices. Furthermore basic processing examples and a web client need to be extended and developed to demonstrate the benefits of providing web-based processing services based on PyWPS for different aspects. 
 
 ####  **Mentors** 
-Jonas Eberle, jonas.eberle gmx de
-
+Jonas Eberle, jonas.eberle gmx de  
 Luís de Sousa, luis.de.sousa protonmail ch
 
 ####  **Required skills** 
