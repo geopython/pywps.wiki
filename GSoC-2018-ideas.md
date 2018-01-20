@@ -18,6 +18,8 @@ Luís de Sousa, luis.de.sousa protonmail ch
 
 **Required skills:** Python intermediate coder with user experience in [lxml](http://lxml.de/), awareness of [OGC Web services](http://opengeospatial.org).
 
+**Test**: the candidate will be examined with a set of questions on the Python language with a focus on the lxml and multiprocessing libraries.
+
 ### 2. Publishing data to MapServer and pycsw 
 
 OGC WPS 1.0.0 Standard and its best-practice document enable to publish OGC OWS services as results. Naturally that would be OGC WCS and WFS (and WMS). PyWPS will never provide such functionality by itself, but it will use external services. In the previous version of PyWPS (3.x), basic support for MapServer was available (the source code is still relevant). 
@@ -34,12 +36,16 @@ Jorge de Jesus, jorge.dejesus geocat net
 
 **Required skills:** Python intermediate coder with user experience in [MapServer](http://mapserver.org), awareness of [pycsw](http://pycsw.org) and [OGC Web services](http://opengeospatial.org).
 
+**Test**: the candidate will be examined with a set of questions focusing on the Python language, the WPS standard and the MapScript Python API.
+
 ### 3. Preparing PyWPS for OSGeo-Live
 
 To ensure and increase the visibility of PyWPS on OSGeo-Live more work needs to be done. The current installation script and the overview and quickstart documents should be reviewed and extended with further examples and best practices. Furthermore basic processing examples and a web client need to be extended and developed to demonstrate the benefits of providing web-based processing services based on PyWPS for different aspects. 
 
 **Mentors:** 
 Jonas Eberle, jonas.eberle gmx de
-... open ...
+Luís de Sousa, luis.de.sousa protonmail ch
 
 **Required skills:** Python as well as HTML/JavaScript intermediate coder, awareness of OGC Web Processing Service (WPS) standard, Knowledge of Unix bash scripting. 
+
+**Test**: the candidate will be examined with a set of questions covering the Python language and issues related with the administration of a Linux system.
