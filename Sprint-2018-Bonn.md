@@ -14,8 +14,8 @@ Bonn , Germany, FOSSGIS
 # Things discussed
 
 * Process deployment in production
- - auto loading incubation
- - Carlsten will write up an issue describing a method to addres this
+  * auto loading incubation
+  * Carlsten will write up an issue describing a method to addres this
 
 * OSGeo-Live
  - Tom reviews the issues 
