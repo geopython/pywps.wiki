@@ -5,6 +5,7 @@
 * [PSC Meeting (2016-03-10)](Meeting-2016-03-10)
 
 # Code sprints
+* [FOSSGIS 2018, Bonn](Sprint-2018-Bonn)
 * [FOSS4G-Europe 2017, Marne-la-Valée](https://github.com/geopython/pywps/wiki/Code-Sprint-2017-Marne-la-Val%C3%A9e)
 * [FOSS4G 2016, Bonn](Sprint-2016-Bonn)
 * [GeoPython 2016, Basel](Sprint-2016-Basel)
