@@ -34,6 +34,10 @@ Bonn , Germany, FOSSGIS
   * pass the CITE tests
   * run CITE tests agains demo instance 
 
+* Repository management
+  * At this time it is not clear we profit from having both `master` and `develop` branches - proposal sent to the PSC to merge the two branches.
+  * Major and minor releases will continue to be marked as tags. Releases branches will be created *ad hoc* to incorporate bug fixes, but only when needed.
+
 # Things done
 
 
