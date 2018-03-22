@@ -34,6 +34,7 @@ The project has demonstrated that it has an open, active and healthy user and de
   - PyWPS has numerous [core contributors](https://github.com/geopython/pywps/blob/develop/CONTRIBUTORS.md) as well as [additional contributors over time](https://github.com/geopython/pywps/graphs/contributors)
   - Some statistics (including number of contributors) for the project can be found at https://www.openhub.net/p/pywps
   - Professional services can be found at the [OSGeo Service Provider Directory](http://www.osgeo.org/search_profile?SET=1&MUL_TECH%5B%5D=00113)
+  - In support of an inclusive and welcoming community, the PyWPS code of conduct can always be found at https://github.com/geopython/pywps/blob/develop/CODE_OF_CONDUCT.md
 
 ## Copyright and License
 
