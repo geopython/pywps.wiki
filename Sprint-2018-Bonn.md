@@ -43,6 +43,7 @@ Bonn , Germany, FOSSGIS
 * Reviewed issue backlog - down from over 40 to 23 open issues.
 * Re-hashed issues for a short term release of version 4.2.0.
 * More complex issues were pushed back to version 4.4.0.
+* [Code of conduct](https://github.com/geopython/pywps/blob/develop/CODE_OF_CONDUCT.md) added to the repository.
 * New release policy voted and implemented:
   * `develop` merged into `master`, with `master` now the main, and only, development branch;
   * new releases still to be marked simply with tags;
@@ -52,6 +53,7 @@ Bonn , Germany, FOSSGIS
 
 # Ideas to follow up
 
+* [Docker extension](https://lists.osgeo.org/pipermail/pywps-dev/2018-March/001213.html) in development by Adam Laza
 * [GSoC proposal by Jan Pisl](https://docs.google.com/document/d/1PBlUGHpL5VA6I5RmGolwnLKwTILGht_FxfmwFSehPGg/edit)
 
 # Fotos
