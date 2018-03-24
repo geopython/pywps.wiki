@@ -14,34 +14,44 @@ Bonn , Germany, FOSSGIS
 # Things discussed
 
 * Process deployment in production
-  * auto loading incubation
-  * Carlsten will write up an issue describing a method to addres this
+  * Auto loading of process would be much useful to avoid restarting a running service.
+  * Carlsten will write up an issue describing a method to address this.
 
 * OSGeo-Live
   * Tom reviews the issues 
-  * Someone volunteered for that
+  * Luís volunteered to do it in the following days
 
 * OSGeo incubation
-  * Tom will write documentation to end 
+  * Tom will write documentation proposing the graduation of the project. 
   * We are still needing developer documentation (explain main classes, main modules, etc)
 
 * WPS 2.0 and ReST
-  * ReST API could be ready soon
-  * Strategically it makes more sense to tackle the ReST API right away
+  * ReST API for WPS 2.0 could be ready soon.
+  * Strategically it makes more sense to tackle the ReST API right away.
 
 * OGC reference implementation
   * need to apply
   * pass the CITE tests
-  * run CITE tests agains demo instance 
+  * run CITE tests against demo instance 
 
 * Repository management
-  * At this time it is not clear we profit from having both `master` and `develop` branches - proposal sent to the PSC to merge the two branches.
+  * At this time it is not clear we profit from having both the `master` and `develop` branches - proposal sent to the PSC to merge the two branches.
   * Major and minor releases will continue to be marked as tags. Releases branches will be created *ad hoc* to incorporate bug fixes, but only when needed.
 
 # Things done
 
+* Reviewed issue backlog - down from over 40 to 23 open issues.
+* Re-hashed issues for a short term release of version 4.2.0.
+* More complex issues were push back to version 4.4.0.
 
 # Ideas to follow up
+
+* [GSoC proposal by Jan Pisl](https://docs.google.com/document/d/1PBlUGHpL5VA6I5RmGolwnLKwTILGht_FxfmwFSehPGg/edit)
+
+# Fotos
+
+![Alt text](https://pbs.twimg.com/media/DY5YAqGXkAAll0R.jpg:large)
+
 
 
 
