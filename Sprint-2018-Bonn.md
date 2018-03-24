@@ -42,7 +42,13 @@ Bonn , Germany, FOSSGIS
 
 * Reviewed issue backlog - down from over 40 to 23 open issues.
 * Re-hashed issues for a short term release of version 4.2.0.
-* More complex issues were push back to version 4.4.0.
+* More complex issues were pushed back to version 4.4.0.
+* New release policy voted and implemented:
+  * `develop` merged into `master`, with `master` now the main, and only, development branch;
+  * new releases still to be marked simply with tags;
+  * if back-ports are required, a new branch is created from the respective release.
+* [PyWPS proposed for graduation](http://osgeo-org.1560.x6.nabble.com/recommend-PyWPS-for-graduation-td5359073.html)
+* Carsten Ehbrecht proposed as new PSC member 
 
 # Ideas to follow up
 
