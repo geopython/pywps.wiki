@@ -21,6 +21,8 @@ needed) and confirm that the information is correct.  The associated ticket is [
 |---|---|---|---|---|---|---|
 |GDAL 1.10.1|MIT|yes|no||||
 |lxml 3.5.0|BSD|yes|no||||
+|flake8|MIT|no|no||||
+|Sphinx|BSD|no|no||||
 
 # <a name="manrev"></a>3. Manual Review
 
