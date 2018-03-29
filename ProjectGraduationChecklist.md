@@ -75,7 +75,7 @@ In order to maintain a consistent level of quality, the project should follow de
 - [x] The project follows a documented testing process. Ideally, this includes both automated and manual testing. Ideally this includes documented conformance to set quality goals, such as reporting Percentage Code. 
    * Automatic coverage service is set up https://coveralls.io/github/geopython/pywps?branch=master
    * Instructions for manual coverage check are in the README.md
-   * Developers are instructed in the [README.md](https://github.com/geopython/pywps/blob/develop/README.md#run-tests) as well as [CONTRIBUTING.rst](https://github.com/geopython/pywps/edit/develop/CONTRIBUTING.rst) instructions file
+   * Developers are instructed in the [README.md](https://github.com/geopython/pywps/blob/develop/README.md#run-tests) as well as [CONTRIBUTING.rst](https://github.com/geopython/pywps/blob/develop/CONTRIBUTING.rst) instructions file
 - [x] Release and testing processes provide sufficient detail for an experienced programmer to follow
   * Everything is described in the [RELEASE-howto.md](https://github.com/geopython/pywps/blob/develop/RELEASE-howto.md) and approved by the PSC
 
