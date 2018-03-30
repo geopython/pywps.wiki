@@ -1,6 +1,6 @@
 # Project Graduation Checklist
 
-Based on the [OSGeo Project Graduation Checklist version 2.0](http://www.osgeo.org/incubator/process/project_graduation_checklist.html).
+Based on the [OSGeo Project Graduation Checklist version 2.0](https://www.osgeo.org/resources/project-graduation-checklist/).
 
 **Creation Date**: 05 March 2016
 
