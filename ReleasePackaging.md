@@ -60,7 +60,7 @@ cd /tmp
 git clone git@github.com:geopython/pywps.git
 cd pywps
 git checkout X.Y.Z
-python setup.py bdist_wheel upload
+python setup.py bdist_wheel upload --universal
 ```
 
 ## Fix the pywps-flask project (only for stable releases)
