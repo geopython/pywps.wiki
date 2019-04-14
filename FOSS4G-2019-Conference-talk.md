@@ -11,6 +11,4 @@ Initially started in 2006, the current 4.x version takes advantage of the state-
 
 PyWPS offers a straightforward WPS development framework with the increasingly popular Python language. Python offers access to a vast array of code libraries that can be easily used in the processes, in particular those for geo-spatial data manipulation, e.g. GRASS, GDAL/OGR, Fiona, Shapely, etc., but also to statistics packages (e.g. rpy2 for R statistics) and data analysis tools (e.g. pandas). PyWPS offers storage mechanisms for process inputs and outputs and spawns processes to the background for asynchronous execution requests.
 
-The last 12 months of development brought mostly bug fixes and stabilisation of 4.x code. There are new tests in the test suite, several fixes in the sphinx code had been added.
-
-The talk will round up some key PyWPS features and present our roadmap for the next releases.
+Talk will present features of the last 12 months of development and outline the roadmap for next versions of PyWPS.
